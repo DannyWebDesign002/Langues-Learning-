@@ -1,0 +1,266 @@
+[
+ {
+  "id": "es-v-adv-01",
+  "topic": "food",
+  "level": "C1",
+  "text": "el paladar",
+  "en": "palate",
+  "say": "ehl pah-lah-DAHR",
+  "ex": {
+   "text": "Tiene un paladar muy fino para el vino.",
+   "en": "She has a very refined palate for wine."
+  }
+ },
+ {
+  "id": "es-v-adv-02",
+  "topic": "food",
+  "level": "C1",
+  "text": "insípido",
+  "en": "bland, tasteless",
+  "say": "een-SEE-pee-doh",
+  "ex": {
+   "text": "El arroz me quedó bastante insípido.",
+   "en": "My rice turned out rather bland."
+  }
+ },
+ {
+  "id": "es-v-adv-03",
+  "topic": "travel",
+  "level": "C1",
+  "text": "el arraigo",
+  "en": "roots, sense of belonging",
+  "say": "ehl ah-RRAY-goh",
+  "ex": {
+   "text": "Tras diez años fuera, siente poco arraigo en su pueblo.",
+   "en": "After ten years away, he feels little connection to his village."
+  }
+ },
+ {
+  "id": "es-v-adv-04",
+  "topic": "travel",
+  "level": "C1",
+  "text": "deambular",
+  "en": "to wander, to stroll aimlessly",
+  "say": "deh-ahm-boo-LAHR",
+  "ex": {
+   "text": "Nos encanta deambular por calles desconocidas.",
+   "en": "We love wandering through unfamiliar streets."
+  }
+ },
+ {
+  "id": "es-v-adv-05",
+  "topic": "home",
+  "level": "C1",
+  "text": "el desahucio",
+  "en": "eviction",
+  "say": "ehl deh-SOW-syoh",
+  "ex": {
+   "text": "Los vecinos lograron parar el desahucio.",
+   "en": "The neighbours managed to stop the eviction."
+  }
+ },
+ {
+  "id": "es-v-adv-06",
+  "topic": "family",
+  "level": "C1",
+  "text": "el vínculo",
+  "en": "bond, tie",
+  "say": "ehl BEEN-koo-loh",
+  "ex": {
+   "text": "Tienen un vínculo muy fuerte con sus abuelos.",
+   "en": "They have a very strong bond with their grandparents."
+  }
+ },
+ {
+  "id": "es-v-adv-07",
+  "topic": "work",
+  "level": "C1",
+  "text": "la conciliación",
+  "en": "work-life balance",
+  "say": "lah kohn-see-lyah-SYOHN",
+  "ex": {
+   "text": "La empresa ha mejorado las medidas de conciliación.",
+   "en": "The company has improved its work-life balance measures."
+  }
+ },
+ {
+  "id": "es-v-adv-08",
+  "topic": "work",
+  "level": "C1",
+  "text": "desempeñar",
+  "en": "to carry out (a role)",
+  "say": "deh-sehm-peh-NYAHR",
+  "ex": {
+   "text": "Desempeña un papel clave en el equipo.",
+   "en": "She plays a key role in the team."
+  }
+ },
+ {
+  "id": "es-v-adv-09",
+  "topic": "work",
+  "level": "C1",
+  "text": "la trayectoria",
+  "en": "track record, career path",
+  "say": "lah trah-yehk-TOH-ryah",
+  "ex": {
+   "text": "Tiene una larga trayectoria en el sector.",
+   "en": "He has a long track record in the industry."
+  }
+ },
+ {
+  "id": "es-v-adv-10",
+  "topic": "hobbies",
+  "level": "C1",
+  "text": "ensimismado",
+  "en": "lost in thought, absorbed",
+  "say": "ehn-see-meez-MAH-doh",
+  "ex": {
+   "text": "Estaba ensimismado en la lectura y no me oyó.",
+   "en": "He was absorbed in his reading and did not hear me."
+  }
+ },
+ {
+  "id": "es-v-adv-11",
+  "topic": "feelings",
+  "level": "C1",
+  "text": "la desidia",
+  "en": "apathy, carelessness",
+  "say": "lah deh-SEE-dyah",
+  "ex": {
+   "text": "Dejó pasar el plazo por pura desidia.",
+   "en": "He let the deadline pass out of sheer apathy."
+  }
+ },
+ {
+  "id": "es-v-adv-12",
+  "topic": "feelings",
+  "level": "C1",
+  "text": "el recelo",
+  "en": "mistrust, wariness",
+  "say": "ehl reh-SEH-loh",
+  "ex": {
+   "text": "Miraba las promesas del político con recelo.",
+   "en": "She viewed the politician's promises with mistrust."
+  }
+ },
+ {
+  "id": "es-v-adv-13",
+  "topic": "feelings",
+  "level": "C1",
+  "text": "conmovedor",
+  "en": "moving, touching",
+  "say": "kohn-moh-beh-DOHR",
+  "ex": {
+   "text": "Fue un discurso sencillo pero conmovedor.",
+   "en": "It was a simple but moving speech."
+  }
+ },
+ {
+  "id": "es-v-adv-14",
+  "topic": "time",
+  "level": "C1",
+  "text": "efímero",
+  "en": "short-lived, fleeting",
+  "say": "eh-FEE-meh-roh",
+  "ex": {
+   "text": "La fama suele ser efímera.",
+   "en": "Fame is usually short-lived."
+  }
+ },
+ {
+  "id": "es-v-adv-15",
+  "topic": "time",
+  "level": "C1",
+  "text": "paulatinamente",
+  "en": "gradually",
+  "say": "pow-lah-TEE-nah-MEHN-teh",
+  "ex": {
+   "text": "La situación mejoró paulatinamente.",
+   "en": "The situation gradually improved."
+  }
+ },
+ {
+  "id": "es-v-adv-16",
+  "topic": "body",
+  "level": "C1",
+  "text": "padecer",
+  "en": "to suffer from",
+  "say": "pah-deh-SEHR",
+  "ex": {
+   "text": "Padece migrañas desde niña.",
+   "en": "She has suffered from migraines since she was a child."
+  }
+ },
+ {
+  "id": "es-v-adv-17",
+  "topic": "city",
+  "level": "C1",
+  "text": "el hacinamiento",
+  "en": "overcrowding",
+  "say": "ehl ah-see-nah-MYEHN-toh",
+  "ex": {
+   "text": "El hacinamiento es un problema en algunos barrios.",
+   "en": "Overcrowding is a problem in some neighbourhoods."
+  }
+ },
+ {
+  "id": "es-v-adv-18",
+  "topic": "verbs",
+  "level": "C1",
+  "text": "matizar",
+  "en": "to qualify, to add nuance",
+  "say": "mah-tee-SAHR",
+  "ex": {
+   "text": "Me gustaría matizar lo que he dicho.",
+   "en": "I would like to qualify what I said."
+  }
+ },
+ {
+  "id": "es-v-adv-19",
+  "topic": "verbs",
+  "level": "C1",
+  "text": "acarrear",
+  "en": "to entail, to bring about",
+  "say": "ah-kah-rreh-AHR",
+  "ex": {
+   "text": "Esa decisión puede acarrear problemas.",
+   "en": "That decision may bring problems."
+  }
+ },
+ {
+  "id": "es-v-adv-20",
+  "topic": "verbs",
+  "level": "C1",
+  "text": "menospreciar",
+  "en": "to underestimate, to look down on",
+  "say": "meh-nohs-preh-SYAHR",
+  "ex": {
+   "text": "No menosprecies su experiencia.",
+   "en": "Don't underestimate her experience."
+  }
+ },
+ {
+  "id": "es-v-adv-21",
+  "topic": "relationships",
+  "level": "C1",
+  "text": "sincerarse",
+  "en": "to open up, to be honest",
+  "say": "seen-seh-RAHR-seh",
+  "ex": {
+   "text": "Al final se sinceró con su pareja.",
+   "en": "In the end he opened up to his partner."
+  }
+ },
+ {
+  "id": "es-v-adv-22",
+  "topic": "relationships",
+  "level": "C1",
+  "text": "la complicidad",
+  "en": "closeness, mutual understanding",
+  "say": "lah kohm-plee-see-DAHD",
+  "ex": {
+   "text": "Entre las dos hermanas hay mucha complicidad.",
+   "en": "The two sisters understand each other very well."
+  }
+ }
+]

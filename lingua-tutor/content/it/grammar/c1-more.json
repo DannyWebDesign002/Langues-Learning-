@@ -1,0 +1,83 @@
+[
+  {
+    "id": "it-g-c1-sequence-of-tenses", "level": "C1", "order": 2, "area": "subjunctive",
+    "title": "Agreement of tenses with the past subjunctive",
+    "summary": "You'll be able to say what you thought, hoped or would like, with the right subjunctive after it.",
+    "sections": [
+      { "heading": "Two questions to ask", "body": "First: is the main verb **present** (*credo*) or **past/conditional** (*credevo, vorrei*)? Second: does the other action happen at the **same time** or **earlier**? Those two answers give you the tense.",
+        "table": { "head": ["Main verb", "Same time", "Earlier"], "rows": [["Credo che...", "sia a casa (is)", "sia uscito (has gone out)"], ["Credevo che...", "fosse a casa (was)", "fosse uscito (had gone out)"]] } },
+      { "heading": "The four subjunctive tenses", "body": "The two compound tenses use the subjunctive of *avere* or *essere* plus the participle. Here are the full forms with *fare*.",
+        "table": { "head": ["", "Present", "Past", "Imperfect", "Pluperfect"], "rows": [["che io", "faccia", "abbia fatto", "facessi", "avessi fatto"], ["che tu", "faccia", "abbia fatto", "facessi", "avessi fatto"], ["che lui / lei / Lei", "faccia", "abbia fatto", "facesse", "avesse fatto"], ["che noi", "facciamo", "abbiamo fatto", "facessimo", "avessimo fatto"], ["che voi", "facciate", "abbiate fatto", "faceste", "aveste fatto"], ["che loro", "facciano", "abbiano fatto", "facessero", "avessero fatto"]] } },
+      { "heading": "After vorrei", "body": "When you'd like **someone else** to do something, the conditional takes the **imperfect** subjunctive, even though you mean now or later: *Vorrei che tu **venissi*** (I'd like you to come). The same goes for *mi piacerebbe che* and *preferirei che*. Compare: *Voglio che tu **venga***." },
+      { "heading": "The future seen from the past", "body": "When you thought something **would** happen later, standard Italian uses the **past conditional**: *Credevo che **sarebbe venuto*** (I thought he would come). English 'would come' tempts you to say *verrebbe*, but Italian needs the compound form here." }
+    ],
+    "examples": [
+      { "text": "Credevo che fosse italiano.", "en": "I thought he was Italian." },
+      { "text": "Vorrei che venissi anche tu.", "en": "I'd like you to come too." },
+      { "text": "Penso che abbiano perso il treno.", "en": "I think they've missed the train." },
+      { "text": "Non sapevo che avessi studiato in Francia.", "en": "I didn't know you had studied in France." },
+      { "text": "Speravo che mi chiamassi.", "en": "I was hoping you would call me." },
+      { "text": "Ero sicura che sarebbe andato tutto bene.", "en": "I was sure that everything would go well." }
+    ],
+    "mistakes": [
+      { "wrong": "Vorrei che tu venga.", "right": "Vorrei che tu venissi.", "why": "After the conditional vorrei, use the imperfect subjunctive. Venga goes with voglio." },
+      { "wrong": "Credevo che sia tardi.", "right": "Credevo che fosse tardi.", "why": "A main verb in the past needs the imperfect subjunctive for the same moment." },
+      { "wrong": "Pensavo che verrebbe anche Luca.", "right": "Pensavo che sarebbe venuto anche Luca.", "why": "For a future seen from the past, Italian uses the past conditional." }
+    ],
+    "exercises": [
+      { "type": "choice", "prompt": "Complete: 'Pensavo che tu ___ vegetariana.' (I thought you were a vegetarian.)", "options": ["sia", "saresti", "sarai", "fossi"], "answer": "fossi", "explain": "Pensavo is past and the two things are true at the same time, so use the imperfect subjunctive. Sia would go with penso." },
+      { "type": "fill", "prompt": "Mi piacerebbe che voi ___ più spesso a trovarci.", "en": "I'd like you to come and see us more often. (to more than one person)", "answers": ["veniste"], "hint": "venire", "explain": "A conditional in the main clause takes the imperfect subjunctive. The voi form is veniste." },
+      { "type": "translate_to", "prompt": "I'd like you to help me. (informal, to one person; start with 'vorrei')", "answers": ["Vorrei che tu mi aiutassi", "Vorrei che mi aiutassi", "Vorrei che tu mi dessi una mano", "Vorrei che mi dessi una mano"], "explain": "You want someone else to act, so use che + imperfect subjunctive. Vorrei aiutarmi would mean helping yourself." },
+      { "type": "translate_from", "prompt": "Non credo che l'abbia fatto apposta.", "answers": ["I don't think he did it on purpose", "I don't think she did it on purpose", "I don't believe he did it on purpose", "I don't believe she did it on purpose", "I don't think he's done it on purpose", "I don't think you did it on purpose"], "explain": "Credo is present and the action came earlier, so Italian uses the past subjunctive abbia fatto." },
+      { "type": "build", "en": "I didn't know that you spoke Japanese.", "answer": "Non sapevo che tu parlassi giapponese", "distractors": ["parli", "parleresti"], "explain": "Non sapevo che takes the subjunctive, and the past main verb calls for the imperfect: parlassi." },
+      { "type": "choice", "prompt": "Complete: 'Credo che Sara ___ ieri sera.' (I think Sara left last night.)", "options": ["parta", "sia partita", "fosse partita"], "answer": "sia partita", "explain": "Credo is present and Sara's action is earlier, so you need the past subjunctive. Fosse partita would go with credevo." }
+    ],
+    "quiz": [
+      { "type": "choice", "prompt": "Complete: 'Preferirei che voi non ___ in casa.' (I'd rather you didn't smoke in the house.)", "options": ["fumaste", "fumiate", "fumereste", "fumate"], "answer": "fumaste", "explain": "Preferirei is a conditional, so it takes the imperfect subjunctive. Fumiate would go with preferisco." },
+      { "type": "fill", "prompt": "Avevo paura che loro si ___ già dimenticati di me.", "en": "I was afraid they had already forgotten me.", "answers": ["fossero"], "hint": "helper verb, subjunctive", "explain": "The forgetting came first, so use the pluperfect subjunctive. Dimenticarsi is reflexive and takes essere: si fossero dimenticati." },
+      { "type": "translate_to", "prompt": "I thought it was easier.", "answers": ["Pensavo che fosse più facile", "Credevo che fosse più facile", "Pensavo fosse più facile", "Credevo fosse più facile", "Pensavo che fosse più semplice", "Credevo che fosse più semplice"], "explain": "A past opinion takes the imperfect subjunctive. You can drop che before the subjunctive here, and Italians often do." },
+      { "type": "build", "en": "He told me that he would call the next day.", "answer": "Mi ha detto che avrebbe chiamato il giorno dopo", "alts": ["Mi ha detto che il giorno dopo avrebbe chiamato"], "distractors": ["chiamerebbe", "avesse"], "explain": "A future seen from the past takes the past conditional: avrebbe chiamato. Chiamerebbe copies the English 'would call'." },
+      { "type": "translate_from", "prompt": "Era importante che tutti fossero d'accordo.", "answers": ["It was important that everyone agreed", "It was important that everybody agreed", "It was important for everyone to agree", "It was important for everybody to agree", "It was important that everyone was in agreement", "It was important that everyone should agree"], "explain": "Era importante che is past, so it takes the imperfect subjunctive fossero. Essere d'accordo means 'to agree'." }
+    ]
+  },
+  {
+    "id": "it-g-c1-nuance-connectors", "level": "C1", "order": 3, "area": "connectors",
+    "title": "Connectors for nuance",
+    "summary": "You'll be able to concede a point, set conditions, correct yourself and build an argument like a native speaker.",
+    "sections": [
+      { "heading": "Conceding: 'although, despite'", "body": "**Nonostante** goes with a noun (*nonostante la pioggia*) or with the **subjunctive** (*nonostante piova*). **Pur + gerund** means 'although' when both verbs have the same subject: *Pur essendo stanco, è uscito* (Although he was tired, he went out). Compare *anche se*, which takes the normal tenses." },
+      { "heading": "Setting conditions", "body": "**Purché** (as long as) and **a meno che non** (unless) both take the subjunctive. The *non* in *a meno che non* is part of the expression and doesn't make the meaning negative.",
+        "table": { "head": ["Connector", "Meaning", "Followed by"], "rows": [["nonostante", "although, despite", "subjunctive or noun"], ["pur", "although", "gerund (same subject)"], ["purché", "as long as, provided", "subjunctive"], ["a meno che non", "unless", "subjunctive"], ["anche se", "even though", "normal tenses"]] } },
+      { "heading": "Infatti is not 'in fact'", "body": "**Infatti** confirms what was just said: *Sembrava chiuso, e infatti lo era* (It looked closed, and indeed it was). English 'in fact' often **corrects**, and for that Italian uses **in realtà** or **anzi**." },
+      { "heading": "Anzi and dunque", "body": "**Anzi** corrects or strengthens: *Non è caro, anzi!* (It's not expensive, quite the opposite!), *È bravo, anzi bravissimo* (He's good, very good in fact). **Dunque** means 'therefore' in an argument, and in speech it also opens a topic: *Dunque, cominciamo* (Right, let's start)." }
+    ],
+    "examples": [
+      { "text": "Nonostante il traffico, siamo arrivati in orario.", "en": "Despite the traffic, we arrived on time." },
+      { "text": "Pur abitando vicino, non ci vediamo mai.", "en": "Although we live close by, we never see each other." },
+      { "text": "Puoi prendere la macchina, purché tu faccia attenzione.", "en": "You can take the car, as long as you're careful." },
+      { "text": "Ci vediamo alle otto, a meno che tu non sia troppo stanco.", "en": "See you at eight, unless you're too tired." },
+      { "text": "Non mi disturbi, anzi, mi fa piacere vederti.", "en": "You're not disturbing me; on the contrary, I'm glad to see you." },
+      { "text": "Aveva detto che avrebbe piovuto, e infatti piove.", "en": "He had said it would rain, and sure enough it's raining." }
+    ],
+    "mistakes": [
+      { "wrong": "Nonostante è tardi, resto ancora un po'.", "right": "Nonostante sia tardi, resto ancora un po'.", "why": "Before a verb, nonostante takes the subjunctive. With the normal present, use anche se è tardi." },
+      { "wrong": "Sembra giovane, ma infatti ha sessant'anni.", "right": "Sembra giovane, ma in realtà ha sessant'anni.", "why": "Infatti confirms. To correct an impression, use in realtà." },
+      { "wrong": "Pur sono stanco, vengo.", "right": "Pur essendo stanco, vengo.", "why": "Pur is followed by the gerund, not by a normal verb form." }
+    ],
+    "exercises": [
+      { "type": "choice", "prompt": "Complete: '___ fosse malato, è andato al lavoro.' (Although he was ill, he went to work.)", "options": ["Anche se", "Nonostante", "Pur", "Purché"], "answer": "Nonostante", "explain": "Fosse is subjunctive, which fits nonostante. Anche se would take era for a fact, and pur needs a gerund." },
+      { "type": "fill", "prompt": "Pur ___ poco, Giulia ha superato l'esame.", "en": "Although she had studied little, Giulia passed the exam.", "answers": ["avendo studiato"], "hint": "studiare, past gerund (two words)", "explain": "Pur takes the gerund. The studying came before the exam, so use the past form avendo studiato." },
+      { "type": "translate_to", "prompt": "Despite the rain, we went out.", "answers": ["Nonostante la pioggia, siamo usciti", "Nonostante la pioggia, siamo uscite", "Siamo usciti nonostante la pioggia", "Siamo uscite nonostante la pioggia", "Malgrado la pioggia, siamo usciti", "Malgrado la pioggia, siamo uscite"], "explain": "Nonostante can go straight before a noun, with no extra preposition. Malgrado works in the same way." },
+      { "type": "translate_from", "prompt": "Vengo anch'io, a meno che non debba lavorare.", "answers": ["I'll come too, unless I have to work", "I'm coming too, unless I have to work", "I'll come as well, unless I have to work", "I'm coming as well, unless I have to work"], "explain": "A meno che non means 'unless'. Its non doesn't translate, so don't read it as 'unless I don't have to work'." },
+      { "type": "build", "en": "You can go out as long as you come home before midnight.", "answer": "Puoi uscire purché tu torni a casa prima di mezzanotte", "distractors": ["nonostante", "tornare"], "explain": "Purché sets a condition and takes the subjunctive. Torni is both the present and the subjunctive form for tu." },
+      { "type": "choice", "prompt": "Complete: 'Non sono arrabbiato, ___, sono contentissimo!' (on the contrary)", "options": ["infatti", "dunque", "anzi"], "answer": "anzi", "explain": "Anzi replaces what was denied with its opposite. Infatti would confirm it, and dunque would draw a conclusion." }
+    ],
+    "quiz": [
+      { "type": "choice", "prompt": "Complete: 'Il negozio sembrava chiuso, e ___ lo era.' (and indeed it was)", "options": ["anzi", "infatti", "in realtà", "purché"], "answer": "infatti", "explain": "The second part confirms the first impression, which is the job of infatti. In realtà and anzi would introduce a correction." },
+      { "type": "fill", "prompt": "Ti presto il libro, purché tu me lo ___ entro venerdì.", "en": "I'll lend you the book, as long as you give it back to me by Friday.", "answers": ["restituisca", "ridia", "renda", "riporti"], "hint": "restituire", "explain": "Purché always takes the subjunctive. Restituire is an -isc- verb, so the form is restituisca." },
+      { "type": "build", "en": "Although he is rich, he lives simply.", "answer": "Pur essendo ricco, vive in modo semplice", "alts": ["Vive in modo semplice, pur essendo ricco"], "distractors": ["è", "sia"], "explain": "The subject is the same in both halves, so pur + gerund works well. Sia would need nonostante or benché." },
+      { "type": "translate_to", "prompt": "It's not difficult; on the contrary, it's very easy. (use 'anzi')", "answers": ["Non è difficile, anzi, è facilissimo", "Non è difficile, anzi è molto facile", "Non è difficile, anzi, è semplicissimo", "Non è difficile, anzi è molto semplice"], "explain": "Anzi moves from what is not true to the stronger opposite. Infatti would be wrong because nothing is being confirmed." },
+      { "type": "choice", "prompt": "Complete: 'Partiamo domani, a meno che non ___ sciopero.' (unless there's a strike)", "options": ["c'è", "ci sarà", "ci sia"], "answer": "ci sia", "explain": "A meno che non takes the subjunctive, so c'è becomes ci sia. The non is part of the expression." }
+    ]
+  }
+]

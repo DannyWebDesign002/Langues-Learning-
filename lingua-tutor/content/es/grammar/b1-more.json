@@ -1,0 +1,149 @@
+[
+  {
+    "id": "es-g-b1-commands", "level": "B1", "order": 4, "area": "irregular",
+    "title": "Commands: telling people what to do",
+    "summary": "Give instructions, offers and advice, and say \"don't\" politely or firmly.",
+    "sections": [
+      {
+        "heading": "The regular forms",
+        "body": "For **tú**, the positive command looks just like \"he speaks\": *habla*. All the other forms, and **every negative**, use the present subjunctive. *Vosotros* commands, used in Spain, change the final -r of the infinitive to **-d**: *hablad*.",
+        "table": {
+          "head": ["", "hablar", "comer", "escribir"],
+          "rows": [
+            ["tú", "habla", "come", "escribe"],
+            ["tú, negative", "no hables", "no comas", "no escribas"],
+            ["usted", "(no) hable", "(no) coma", "(no) escriba"],
+            ["ustedes", "(no) hablen", "(no) coman", "(no) escriban"],
+            ["vosotros (Spain)", "hablad", "comed", "escribid"],
+            ["vosotros, negative", "no habléis", "no comáis", "no escribáis"]
+          ]
+        }
+      },
+      {
+        "heading": "Eight short irregulars",
+        "body": "Only the positive *tú* form is short. The rest come from the subjunctive.",
+        "table": {
+          "head": ["Infinitive", "tú", "tú, negative", "usted"],
+          "rows": [
+            ["decir (say)", "di", "no digas", "diga"],
+            ["hacer (do)", "haz", "no hagas", "haga"],
+            ["ir (go)", "ve", "no vayas", "vaya"],
+            ["poner (put)", "pon", "no pongas", "ponga"],
+            ["salir (go out)", "sal", "no salgas", "salga"],
+            ["ser (be)", "sé", "no seas", "sea"],
+            ["tener (have)", "ten", "no tengas", "tenga"],
+            ["venir (come)", "ven", "no vengas", "venga"]
+          ]
+        }
+      },
+      {
+        "heading": "Where the pronouns go",
+        "body": "In a **positive** command, join them to the end: *Dímelo*, *Siéntate*. In a **negative** command, put them before the verb: *No me lo digas*, *No te sientes*. You often need a written accent to keep the stress in the same place: *compra → cómpralo*."
+      },
+      {
+        "heading": "Sounding friendly",
+        "body": "Commands are less rude in Spanish than in English: *Pasa, pasa* and *Dime* are warm and normal. To soften them, add *por favor* or ask a question instead: *¿Me pasas la sal?*"
+      }
+    ],
+    "examples": [
+      { "text": "Pasa y siéntate.", "en": "Come in and sit down." },
+      { "text": "No te preocupes.", "en": "Don't worry." },
+      { "text": "Dime la verdad.", "en": "Tell me the truth." },
+      { "text": "Siga todo recto y gire a la derecha.", "en": "Go straight on and turn right." },
+      { "text": "Niños, no hagáis ruido.", "en": "Children, don't make any noise. (Spain)" },
+      { "text": "Perdone, ¿me puede ayudar?", "en": "Excuse me, can you help me?" }
+    ],
+    "mistakes": [
+      { "wrong": "No habla tan rápido, por favor.", "right": "No hables tan rápido, por favor.", "why": "A negative command to tú needs the subjunctive form. No habla means \"he doesn't speak\"." },
+      { "wrong": "No dímelo.", "right": "No me lo digas.", "why": "In the negative the pronouns move in front of the verb, and the verb itself changes to digas." },
+      { "wrong": "Hace la cama ahora mismo.", "right": "Haz la cama ahora mismo.", "why": "The tú command of hacer is the short form haz. Hace means \"he or she makes\"." }
+    ],
+    "exercises": [
+      { "type": "fill", "prompt": "Ana, ___ aquí un momento, por favor.", "en": "Ana, come here a moment, please.", "answers": ["ven"], "hint": "venir (tú)", "explain": "Venir has the short tú command ven. Viene means \"he or she comes\"." },
+      { "type": "choice", "prompt": "Tell a friend \"Don't touch that\".", "options": ["No tocas eso.", "No toca eso.", "No toques eso."], "answer": "No toques eso.", "explain": "Negative commands use the subjunctive. Tocar changes c to qu to keep the sound: toques." },
+      { "type": "translate_to", "prompt": "Don't worry. (informal, one person)", "answers": ["No te preocupes", "Tú no te preocupes"], "explain": "Preocuparse is reflexive. In a negative command te goes before the verb, and the verb is in the subjunctive." },
+      { "type": "build", "en": "Close the door, please. (to a friend)", "answer": "Cierra la puerta por favor", "alts": ["Por favor cierra la puerta"], "distractors": ["cierre", "cierras"], "explain": "The positive tú command is cierra. Cierre is the polite form for usted." },
+      { "type": "translate_from", "prompt": "No me esperes para cenar.", "answers": ["Don't wait for me for dinner", "Don't wait for me to have dinner", "Do not wait for me for dinner"], "explain": "Esperar means \"wait for\", so there is no extra word for \"for\". Me goes before the verb in the negative." },
+      { "type": "choice", "prompt": "You found a good book. Tell a friend \"Buy it\" (el libro).", "options": ["Lo compra.", "Cómpralo.", "Compra lo.", "Cómpralos."], "answer": "Cómpralo.", "explain": "In a positive command the pronoun joins the end of the verb, and an accent keeps the stress on com-." }
+    ],
+    "quiz": [
+      { "type": "choice", "prompt": "You speak to an elderly stranger as usted. How do you say \"Sit down\"?", "options": ["Siéntese.", "Siéntate.", "Se siente.", "Sentaos."], "answer": "Siéntese.", "explain": "The usted command is siente plus se: siéntese. Siéntate is for tú and sentaos is for vosotros." },
+      { "type": "fill", "prompt": "Pablo, no ___ tonterías.", "en": "Pablo, don't talk nonsense.", "answers": ["digas"], "hint": "decir (tú)", "explain": "The negative command uses the subjunctive: digas. The short form di is only for positive commands." },
+      { "type": "translate_to", "prompt": "Tell me. (informal, one person)", "answers": ["Dime", "Cuéntame", "Dímelo"], "explain": "Di is the tú command of decir, and me joins the end: dime. It is also a common way to say \"Yes? Go on\"." },
+      { "type": "build", "en": "Don't tell it to anybody. (informal, one person)", "answer": "No se lo digas a nadie", "distractors": ["dilo", "le"], "explain": "In a negative command both pronouns go before the verb, and le changes to se before lo." },
+      { "type": "translate_from", "prompt": "Ten cuidado con el escalón.", "answers": ["Be careful with the step", "Mind the step", "Watch the step", "Watch out for the step", "Careful with the step"], "explain": "Ten is the tú command of tener. Tener cuidado means \"to be careful\"." }
+    ]
+  },
+  {
+    "id": "es-g-b1-perfect-tenses", "level": "B1", "order": 5, "area": "past",
+    "title": "I have done, I had done: the perfect tenses",
+    "summary": "Talk about your experiences and say what had already happened before something else.",
+    "sections": [
+      {
+        "heading": "Haber + participle",
+        "body": "Both tenses use **haber** and a past participle. The **present perfect** is \"I have spoken\" and the **pluperfect** is \"I had spoken\". The participle never changes here, and nothing goes between the two words: *No lo he visto nunca*.",
+        "table": {
+          "head": ["", "present perfect", "pluperfect"],
+          "rows": [
+            ["yo", "he hablado", "había hablado"],
+            ["tú", "has hablado", "habías hablado"],
+            ["él / ella / usted", "ha hablado", "había hablado"],
+            ["nosotros", "hemos hablado", "habíamos hablado"],
+            ["vosotros", "habéis hablado", "habíais hablado"],
+            ["ellos / ustedes", "han hablado", "habían hablado"]
+          ]
+        }
+      },
+      {
+        "heading": "Making the participle",
+        "body": "Change **-ar** to **-ado**, and **-er** or **-ir** to **-ido**: *hablado, comido, vivido*. These common ones are irregular.",
+        "table": {
+          "head": ["Infinitive", "Participle", "Infinitive", "Participle"],
+          "rows": [
+            ["hacer", "hecho", "ver", "visto"],
+            ["decir", "dicho", "poner", "puesto"],
+            ["escribir", "escrito", "volver", "vuelto"],
+            ["abrir", "abierto", "romper", "roto"],
+            ["morir", "muerto", "ser / ir", "sido / ido"]
+          ]
+        }
+      },
+      {
+        "heading": "When to use the present perfect",
+        "body": "Use it for life experiences and things that are still open: *¿Has estado en Perú?*, *Todavía no he terminado*. In most of Spain it is also normal for anything that happened **today** or **this week**. Most of Latin America prefers the preterite there: *Hoy comí tarde*."
+      },
+      {
+        "heading": "When to use the pluperfect",
+        "body": "Use it for the **earlier** of two past moments: *Cuando llegué, el tren ya había salido*. It works almost exactly like English \"had done\"."
+      }
+    ],
+    "examples": [
+      { "text": "¿Has probado el ceviche?", "en": "Have you tried ceviche?" },
+      { "text": "Nunca he estado en México.", "en": "I've never been to Mexico." },
+      { "text": "Todavía no hemos cenado.", "en": "We haven't had dinner yet." },
+      { "text": "¿Quién ha roto el vaso?", "en": "Who has broken the glass?" },
+      { "text": "Cuando llegamos, la película ya había empezado.", "en": "When we arrived, the film had already started." },
+      { "text": "Me dijo que había perdido las llaves.", "en": "She told me she had lost her keys." }
+    ],
+    "mistakes": [
+      { "wrong": "He escribido un correo.", "right": "He escrito un correo.", "why": "Escribir has an irregular participle, escrito. Learn it with hecho, dicho, visto and puesto." },
+      { "wrong": "Tengo visto esa película.", "right": "He visto esa película.", "why": "\"Have\" in this tense is haber, not tener. Tener is for possession." },
+      { "wrong": "He vivido en Madrid desde hace tres años.", "right": "Vivo en Madrid desde hace tres años.", "why": "If you still live there, Spanish normally uses the present. English \"have lived for\" doesn't translate word for word." }
+    ],
+    "exercises": [
+      { "type": "fill", "prompt": "¿Alguna vez has ___ un pulpo vivo?", "en": "Have you ever seen a live octopus?", "answers": ["visto"], "hint": "ver", "explain": "Ver has the irregular participle visto. The regular-looking form \"veído\" doesn't exist." },
+      { "type": "choice", "prompt": "Complete: \"Nunca ___ en Argentina\" (I've never been to Argentina).", "options": ["tengo estado", "he estado", "he ido estado", "soy estado"], "answer": "he estado", "explain": "The present perfect always uses haber: he + estado. Tener and ser are never used to make it." },
+      { "type": "translate_to", "prompt": "I haven't finished yet.", "answers": ["Todavía no he terminado", "Aún no he terminado", "No he terminado todavía", "Todavía no he acabado", "No he terminado aún", "Aún no he acabado"], "explain": "Todavía no or aún no means \"not yet\", and no goes before he." },
+      { "type": "build", "en": "When I arrived, she had already left.", "answer": "Cuando llegué ella ya se había ido", "alts": ["Ella ya se había ido cuando llegué", "Cuando llegué ya se había ido ella", "Ya se había ido ella cuando llegué"], "distractors": ["ha", "sido"], "explain": "Her leaving happened before you arrived, so it takes the pluperfect. Se goes before había." },
+      { "type": "translate_from", "prompt": "¿Has hecho la compra?", "answers": ["Have you done the shopping?", "Have you done the grocery shopping?", "Did you do the shopping?", "Have you done the food shopping?"], "explain": "Hecho is the irregular participle of hacer. Hacer la compra is to do the food shopping." },
+      { "type": "choice", "prompt": "Complete: \"No fui al cine con ellos porque ya ___ la película la semana anterior\" (I didn't go to the cinema with them because I had already seen the film the week before).", "options": ["he visto", "veía", "había visto"], "answer": "había visto", "explain": "Seeing the film came before another past moment, so use the pluperfect: había visto." }
+    ],
+    "quiz": [
+      { "type": "fill", "prompt": "Mis padres todavía no ___ llegado.", "en": "My parents haven't arrived yet.", "answers": ["han"], "hint": "haber, present", "explain": "They have is han. The participle llegado stays the same for everyone." },
+      { "type": "choice", "prompt": "What is the participle of \"decir\"?", "options": ["decido", "dicho", "dijo", "decidido"], "answer": "dicho", "explain": "Dicho is irregular. Dijo is \"he said\", and decidido comes from decidir, to decide." },
+      { "type": "translate_to", "prompt": "Have you been to Spain? (informal, one person)", "answers": ["¿Has estado en España?", "¿Tú has estado en España?", "¿Has ido a España?", "¿Has estado alguna vez en España?"], "explain": "\"Have been to\" a place is usually haber estado en." },
+      { "type": "build", "en": "I had never eaten so well.", "answer": "Nunca había comido tan bien", "distractors": ["he", "bueno"], "explain": "\"I had\" is había, and because nunca comes first there is no no." },
+      { "type": "translate_from", "prompt": "Me he dejado el móvil en casa.", "answers": ["I've left my phone at home", "I have left my phone at home", "I left my phone at home", "I've left my mobile at home", "I left my mobile at home", "I have left my mobile at home"], "explain": "Dejarse algo means to leave something behind by mistake. Me goes before he." }
+    ]
+  }
+]
