@@ -1,0 +1,380 @@
+[
+ {
+  "id": "it-p-swear-01",
+  "cat": "swearing",
+  "level": "A2",
+  "strength": "mild",
+  "text": "Accidenti!",
+  "en": "Damn! / Wow!",
+  "say": "aht-chee-DEHN-tee",
+  "register": "informal",
+  "ex": {
+   "text": "Accidenti, ho dimenticato l'ombrello!",
+   "en": "Damn, I've forgotten my umbrella!"
+  },
+  "note": "Safe with anyone, even slightly old-fashioned."
+ },
+ {
+  "id": "it-p-swear-02",
+  "cat": "swearing",
+  "level": "A2",
+  "strength": "mild",
+  "text": "Cavolo!",
+  "en": "Heck! / Wow!",
+  "say": "KAH-voh-loh",
+  "register": "informal",
+  "ex": {
+   "text": "Cavolo, che bella casa!",
+   "en": "Wow, what a beautiful house!"
+  },
+  "note": "Literally \"cabbage\": the harmless stand-in for \"cazzo\". It works in the same phrases: che cavolo vuoi?"
+ },
+ {
+  "id": "it-p-swear-03",
+  "cat": "swearing",
+  "level": "A2",
+  "strength": "mild",
+  "text": "Porca miseria!",
+  "en": "Damn it!",
+  "say": "POHR-kah mee-ZEH-ryah",
+  "register": "informal",
+  "ex": {
+   "text": "Porca miseria, ho perso il treno!",
+   "en": "Damn it, I've missed the train!"
+  },
+  "note": "Fine among friends. Never put God or the Madonna after \"porco/porca\": blasphemy (una bestemmia) is the real taboo in Italy and can even bring a fine."
+ },
+ {
+  "id": "it-p-swear-04",
+  "cat": "swearing",
+  "level": "A2",
+  "strength": "mild",
+  "text": "Che schifo!",
+  "en": "That's disgusting!",
+  "say": "keh SKEE-foh",
+  "register": "informal",
+  "ex": {
+   "text": "Che schifo, c'è un capello nella zuppa!",
+   "en": "That's disgusting, there's a hair in the soup!"
+  },
+  "note": "Not a swear word, but blunt. Don't say it about someone's cooking."
+ },
+ {
+  "id": "it-p-swear-05",
+  "cat": "swearing",
+  "level": "A2",
+  "strength": "mild",
+  "text": "Stai zitto!",
+  "en": "Shut up!",
+  "say": "STAH-ee TSEET-toh",
+  "register": "informal",
+  "ex": {
+   "text": "Stai zitto, sto cercando di dormire!",
+   "en": "Shut up, I'm trying to sleep!"
+  },
+  "note": "To a woman: stai zitta. Rude unless you are joking.",
+  "softer": "Fai silenzio, per favore"
+ },
+ {
+  "id": "it-p-swear-06",
+  "cat": "swearing",
+  "level": "A2",
+  "strength": "mild",
+  "text": "scemo",
+  "en": "silly / idiot",
+  "say": "SHEH-moh",
+  "register": "informal",
+  "ex": {
+   "text": "Dai, non fare lo scemo!",
+   "en": "Come on, don't be silly!"
+  },
+  "note": "Often affectionate. Feminine: scema."
+ },
+ {
+  "id": "it-p-swear-07",
+  "cat": "swearing",
+  "level": "A2",
+  "strength": "strong",
+  "text": "Merda!",
+  "en": "Shit!",
+  "say": "MEHR-dah",
+  "register": "informal",
+  "ex": {
+   "text": "Merda, ho lasciato le chiavi in macchina!",
+   "en": "Shit, I left the keys in the car!"
+  },
+  "note": "Works just like the English.",
+  "softer": "Accidenti!"
+ },
+ {
+  "id": "it-p-swear-08",
+  "cat": "swearing",
+  "level": "A2",
+  "strength": "strong",
+  "text": "Cazzo!",
+  "en": "Fuck!",
+  "say": "KAHT-tsoh",
+  "register": "informal",
+  "ex": {
+   "text": "Cazzo, sono già le nove!",
+   "en": "Fuck, it's nine already!"
+  },
+  "note": "The most used Italian swear word. Literally \"dick\". Constant among friends, wrong at work or with older people you don't know.",
+  "softer": "Cavolo!"
+ },
+ {
+  "id": "it-p-swear-09",
+  "cat": "swearing",
+  "level": "B1",
+  "strength": "mild",
+  "text": "Che palle!",
+  "en": "What a pain! / How boring!",
+  "say": "keh PAHL-leh",
+  "register": "informal",
+  "ex": {
+   "text": "Che palle, devo lavorare anche domenica.",
+   "en": "What a pain, I have to work on Sunday too."
+  },
+  "note": "Literally \"what balls\". Slightly crude, but very common.",
+  "softer": "Che noia!"
+ },
+ {
+  "id": "it-p-swear-10",
+  "cat": "swearing",
+  "level": "B1",
+  "strength": "strong",
+  "text": "Che culo!",
+  "en": "Lucky bastard! / What luck!",
+  "say": "keh KOO-loh",
+  "register": "informal",
+  "ex": {
+   "text": "Hai trovato parcheggio in centro? Che culo!",
+   "en": "You found a parking space in the centre? You lucky bastard!"
+  },
+  "note": "Literally \"what an arse\", but it means luck.",
+  "softer": "Che fortuna!"
+ },
+ {
+  "id": "it-p-swear-11",
+  "cat": "swearing",
+  "level": "B1",
+  "strength": "mild",
+  "text": "Non me ne frega niente",
+  "en": "I couldn't care less",
+  "say": "nohn meh neh FREH-gah NYEHN-teh",
+  "register": "informal",
+  "ex": {
+   "text": "Non me ne frega niente del calcio.",
+   "en": "I couldn't care less about football."
+  },
+  "note": "Blunt rather than vulgar.",
+  "softer": "Non mi interessa"
+ },
+ {
+  "id": "it-p-swear-12",
+  "cat": "swearing",
+  "level": "B1",
+  "strength": "strong",
+  "text": "Non me ne frega un cazzo",
+  "en": "I don't give a fuck",
+  "say": "nohn meh neh FREH-gah oon KAHT-tsoh",
+  "register": "informal",
+  "ex": {
+   "text": "Non me ne frega un cazzo di quello che dice.",
+   "en": "I don't give a fuck what he says."
+  },
+  "note": "The strong version of \"non me ne frega niente\".",
+  "softer": "Non me ne importa niente"
+ },
+ {
+  "id": "it-p-swear-13",
+  "cat": "swearing",
+  "level": "B1",
+  "strength": "very strong",
+  "text": "Che cazzo vuoi?",
+  "en": "What the fuck do you want?",
+  "say": "keh KAHT-tsoh VWOY",
+  "register": "informal",
+  "ex": {
+   "text": "Smettila di fissarmi! Che cazzo vuoi?",
+   "en": "Stop staring at me! What the fuck do you want?"
+  },
+  "note": "Aggressive. To a stranger it can start a fight.",
+  "softer": "Che cosa vuoi?"
+ },
+ {
+  "id": "it-p-swear-14",
+  "cat": "swearing",
+  "level": "B1",
+  "strength": "strong",
+  "text": "stronzo",
+  "en": "arsehole / bastard",
+  "say": "STROHN-tsoh",
+  "register": "informal",
+  "ex": {
+   "text": "Il mio ex è uno stronzo.",
+   "en": "My ex is an arsehole."
+  },
+  "note": "Literally \"turd\". Feminine: stronza.",
+  "softer": "antipatico"
+ },
+ {
+  "id": "it-p-swear-15",
+  "cat": "swearing",
+  "level": "B1",
+  "strength": "strong",
+  "text": "coglione",
+  "en": "dickhead / idiot",
+  "say": "koh-LYOH-neh",
+  "register": "informal",
+  "ex": {
+   "text": "Che coglione, ho sbagliato strada di nuovo.",
+   "en": "What a dickhead, I took the wrong road again."
+  },
+  "note": "Literally \"testicle\". Often said about yourself; a strong insult to someone else.",
+  "softer": "cretino"
+ },
+ {
+  "id": "it-p-swear-16",
+  "cat": "swearing",
+  "level": "B1",
+  "strength": "mild",
+  "text": "Vai a quel paese!",
+  "en": "Get lost!",
+  "say": "VAH-ee ah kwehl pah-EH-zeh",
+  "register": "informal",
+  "ex": {
+   "text": "Ma vai a quel paese, non ti credo!",
+   "en": "Oh, get lost, I don't believe you!"
+  },
+  "note": "Literally \"go to that village\": the clean stand-in for \"vaffanculo\". No swear word in it, but still rude if you mean it."
+ },
+ {
+  "id": "it-p-swear-17",
+  "cat": "swearing",
+  "level": "B1",
+  "strength": "very strong",
+  "text": "Vaffanculo!",
+  "en": "Fuck off! / Fuck you!",
+  "say": "vahf-fahn-KOO-loh",
+  "register": "informal",
+  "ex": {
+   "text": "Mi hai mentito di nuovo. Vaffanculo!",
+   "en": "You lied to me again. Fuck you!"
+  },
+  "note": "Strong when aimed at a person, milder when shouted at a broken printer. Close friends also say it as a joke.",
+  "softer": "Vai a quel paese!"
+ },
+ {
+  "id": "it-p-swear-18",
+  "cat": "swearing",
+  "level": "B1",
+  "strength": "strong",
+  "text": "incazzato",
+  "en": "pissed off",
+  "say": "een-kaht-TSAH-toh",
+  "register": "informal",
+  "ex": {
+   "text": "Sono incazzato nero con mio fratello.",
+   "en": "I'm absolutely furious with my brother."
+  },
+  "note": "Feminine: incazzata. The verb is incazzarsi.",
+  "softer": "arrabbiato"
+ },
+ {
+  "id": "it-p-swear-19",
+  "cat": "swearing",
+  "level": "B1",
+  "strength": "strong",
+  "text": "Che cazzata!",
+  "en": "What bullshit!",
+  "say": "keh kaht-TSAH-tah",
+  "register": "informal",
+  "ex": {
+   "text": "Non è vero, che cazzata!",
+   "en": "That's not true, what bullshit!"
+  },
+  "note": "\"Fare una cazzata\" means to do something really stupid.",
+  "softer": "Che sciocchezza!"
+ },
+ {
+  "id": "it-p-swear-20",
+  "cat": "swearing",
+  "level": "B2",
+  "strength": "strong",
+  "text": "Porca puttana!",
+  "en": "Fucking hell!",
+  "say": "POHR-kah poot-TAH-nah",
+  "register": "informal",
+  "ex": {
+   "text": "Porca puttana, mi hanno rubato la bici!",
+   "en": "Fucking hell, they've stolen my bike!"
+  },
+  "note": "Very vulgar, but not blasphemous.",
+  "softer": "Porca miseria!"
+ },
+ {
+  "id": "it-p-swear-21",
+  "cat": "swearing",
+  "level": "B2",
+  "strength": "strong",
+  "text": "Mi hai rotto le palle",
+  "en": "You're really pissing me off",
+  "say": "mee ah-ee ROHT-toh leh PAHL-leh",
+  "register": "informal",
+  "ex": {
+   "text": "Basta, mi hai rotto le palle con queste storie.",
+   "en": "Enough, you're really pissing me off with these stories."
+  },
+  "note": "Literally \"you've broken my balls\". People of any gender say it.",
+  "softer": "Mi hai stufato"
+ },
+ {
+  "id": "it-p-swear-22",
+  "cat": "swearing",
+  "level": "B2",
+  "strength": "strong",
+  "text": "rompicoglioni",
+  "en": "pain in the arse (a person)",
+  "say": "rohm-pee-koh-LYOH-nee",
+  "register": "informal",
+  "ex": {
+   "text": "Il vicino è un rompicoglioni.",
+   "en": "The neighbour is a pain in the arse."
+  },
+  "note": "The same form for men and women.",
+  "softer": "rompiscatole"
+ },
+ {
+  "id": "it-p-swear-23",
+  "cat": "swearing",
+  "level": "B2",
+  "strength": "strong",
+  "text": "Minchia!",
+  "en": "Fuck! / Wow!",
+  "say": "MEEN-kyah",
+  "register": "informal",
+  "ex": {
+   "text": "Minchia, che caldo!",
+   "en": "Fuck, it's hot!"
+  },
+  "note": "Southern, especially Sicilian, now heard all over Italy. Literally \"dick\".",
+  "softer": "Mamma mia!"
+ },
+ {
+  "id": "it-p-swear-24",
+  "cat": "swearing",
+  "level": "B2",
+  "strength": "very strong",
+  "text": "figlio di puttana",
+  "en": "son of a bitch",
+  "say": "FEE-lyoh dee poot-TAH-nah",
+  "register": "informal",
+  "ex": {
+   "text": "Quel figlio di puttana mi ha rubato il portafoglio.",
+   "en": "That son of a bitch stole my wallet."
+  },
+  "note": "One of the strongest insults, because it brings in someone's mother. Recognise it; think hard before saying it.",
+  "softer": "disgraziato"
+ }
+]

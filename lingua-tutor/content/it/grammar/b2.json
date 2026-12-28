@@ -1,0 +1,321 @@
+[
+ {
+  "id": "it-g-b2-complex-sentences",
+  "level": "B2",
+  "order": 4,
+  "area": "connectors",
+  "title": "Complex sentences: 'if' clauses and relative pronouns",
+  "summary": "You'll be able to talk about imaginary situations and regrets, and link ideas smoothly with 'who', 'which' and 'whose'.",
+  "sections": [
+   {
+    "heading": "Three kinds of 'if'",
+    "body": "Italian separates real, imaginary and impossible conditions. The golden rule: for imaginary and impossible ones, **se** takes the **subjunctive**, never the conditional. The conditional goes in the other half.",
+    "table": {
+     "head": [
+      "Type",
+      "Se + ...",
+      "Result",
+      "Example"
+     ],
+     "rows": [
+      [
+       "real",
+       "present or future",
+       "present, future or imperative",
+       "Se piove, resto a casa."
+      ],
+      [
+       "imaginary (now or future)",
+       "imperfect subjunctive",
+       "conditional",
+       "Se avessi tempo, verrei."
+      ],
+      [
+       "impossible (past)",
+       "pluperfect subjunctive",
+       "past conditional",
+       "Se avessi saputo, sarei venuto."
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "The imperfect subjunctive",
+    "body": "Drop **-re** from the dictionary form and add the endings. The *io* and *tu* forms are the same. Irregular verbs include *essere*, *fare* (*facessi*), *dire* (*dicessi*), *stare* (*stessi*) and *dare* (*dessi*).",
+    "table": {
+     "head": [
+      "",
+      "parlare",
+      "avere",
+      "dormire",
+      "essere"
+     ],
+     "rows": [
+      [
+       "io",
+       "parlassi",
+       "avessi",
+       "dormissi",
+       "fossi"
+      ],
+      [
+       "tu",
+       "parlassi",
+       "avessi",
+       "dormissi",
+       "fossi"
+      ],
+      [
+       "lui / lei / Lei",
+       "parlasse",
+       "avesse",
+       "dormisse",
+       "fosse"
+      ],
+      [
+       "noi",
+       "parlassimo",
+       "avessimo",
+       "dormissimo",
+       "fossimo"
+      ],
+      [
+       "voi",
+       "parlaste",
+       "aveste",
+       "dormiste",
+       "foste"
+      ],
+      [
+       "loro",
+       "parlassero",
+       "avessero",
+       "dormissero",
+       "fossero"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "The pluperfect subjunctive",
+    "body": "Use the imperfect subjunctive of *avere* or *essere* plus the participle. You can mix time frames: *Se avessi studiato medicina, ora sarei medico* (If I had studied medicine, I'd be a doctor now).",
+    "table": {
+     "head": [
+      "",
+      "parlare",
+      "andare"
+     ],
+     "rows": [
+      [
+       "io",
+       "avessi parlato",
+       "fossi andato/a"
+      ],
+      [
+       "tu",
+       "avessi parlato",
+       "fossi andato/a"
+      ],
+      [
+       "lui / lei / Lei",
+       "avesse parlato",
+       "fosse andato/a"
+      ],
+      [
+       "noi",
+       "avessimo parlato",
+       "fossimo andati/e"
+      ],
+      [
+       "voi",
+       "aveste parlato",
+       "foste andati/e"
+      ],
+      [
+       "loro",
+       "avessero parlato",
+       "fossero andati/e"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Che, cui and il quale",
+    "body": "**Che** means who, which or that, as subject or direct object, and you can never leave it out. After a preposition, use **cui**: *la persona **con cui** lavoro* (the person I work with). For 'whose', put **cui** between the article and the noun: *un autore **i cui libri** adoro*. **Il quale / la quale / i quali / le quali** can replace them in formal Italian or to avoid confusion, and joins with prepositions: *la ragione **per la quale***."
+   }
+  ],
+  "examples": [
+   {
+    "text": "Se avessi più tempo, viaggerei di più.",
+    "en": "If I had more time, I would travel more."
+   },
+   {
+    "text": "Se me l'avessi detto, ti avrei aiutato.",
+    "en": "If you had told me, I would have helped you."
+   },
+   {
+    "text": "Se fossi in te, non ci andrei.",
+    "en": "If I were you, I wouldn't go."
+   },
+   {
+    "text": "Il ragazzo che hai conosciuto ieri è mio cugino.",
+    "en": "The boy you met yesterday is my cousin."
+   },
+   {
+    "text": "Questa è la casa in cui sono cresciuto.",
+    "en": "This is the house I grew up in."
+   },
+   {
+    "text": "È una scrittrice i cui romanzi sono tradotti in tutto il mondo.",
+    "en": "She's a writer whose novels are translated all over the world."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Se avrei tempo, verrei.",
+    "right": "Se avessi tempo, verrei.",
+    "why": "Never use the conditional straight after se in this kind of sentence. Use the imperfect subjunctive."
+   },
+   {
+    "wrong": "La persona che ti ho parlato",
+    "right": "La persona di cui ti ho parlato",
+    "why": "You talk di (about) someone, so you need the preposition plus cui."
+   },
+   {
+    "wrong": "Il film ho visto ieri era bello.",
+    "right": "Il film che ho visto ieri era bello.",
+    "why": "English can drop 'that', but Italian always needs che."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "Complete: 'Se ___ ricco, comprerei una casa al mare.' (If I were rich)",
+    "options": [
+     "sarei",
+     "fossi",
+     "fosse",
+     "ero"
+    ],
+    "answer": "fossi",
+    "explain": "An imaginary condition takes se + imperfect subjunctive, and the io form is fossi. Sarei belongs in the result half of a sentence."
+   },
+   {
+    "type": "fill",
+    "prompt": "Se tu mi avessi chiamato, ti ___ a prendere alla stazione.",
+    "en": "If you had called me, I would have come to pick you up at the station.",
+    "answers": [
+     "sarei venuto",
+     "sarei venuta"
+    ],
+    "hint": "venire, past conditional (two words)",
+    "explain": "The result of an impossible past condition is the past conditional. Venire takes essere, so it is sarei venuto, or venuta for a woman."
+   },
+   {
+    "type": "translate_to",
+    "prompt": "If I were you, I would accept.",
+    "answers": [
+     "Se fossi in te, accetterei",
+     "Se fossi in te accetterei",
+     "Accetterei, se fossi in te",
+     "Se io fossi in te, accetterei",
+     "Se fossi te, accetterei",
+     "Al posto tuo, accetterei"
+    ],
+    "explain": "The set phrase is se fossi in te, literally 'if I were in you'. The conditional accetterei goes in the other half."
+   },
+   {
+    "type": "translate_from",
+    "prompt": "Ecco il collega di cui ti ho parlato.",
+    "answers": [
+     "Here's the colleague I told you about",
+     "Here is the colleague I told you about",
+     "This is the colleague I told you about",
+     "Here's the colleague I spoke to you about",
+     "Here's the colleague I talked to you about",
+     "Here is the colleague that I told you about"
+    ],
+    "explain": "Di cui means 'about whom'. In Italian the preposition always goes before the relative pronoun."
+   },
+   {
+    "type": "build",
+    "en": "The people I work with are very kind.",
+    "answer": "Le persone con cui lavoro sono molto gentili",
+    "distractors": [
+     "che",
+     "chi"
+    ],
+    "explain": "After the preposition con you need cui. Che can't follow a preposition here, and chi means 'who' in questions."
+   },
+   {
+    "type": "choice",
+    "prompt": "Which sentence correctly says 'a friend whose sister lives in Rome'?",
+    "options": [
+     "un amico che sorella vive a Roma",
+     "un amico di cui sorella vive a Roma",
+     "un amico la cui sorella vive a Roma"
+    ],
+    "answer": "un amico la cui sorella vive a Roma",
+    "explain": "For 'whose', put cui between the article and the noun. The article agrees with sorella, the thing or person possessed."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "fill",
+    "prompt": "Se loro ___ più tempo, resterebbero volentieri.",
+    "en": "If they had more time, they would gladly stay.",
+    "answers": [
+     "avessero"
+    ],
+    "hint": "avere, imperfect subjunctive",
+    "explain": "The conditional resterebbero shows an imaginary situation, so se takes the imperfect subjunctive. The loro ending is -ssero."
+   },
+   {
+    "type": "choice",
+    "prompt": "Complete: 'Il motivo ___ ti scrivo è semplice.' (The reason why I'm writing to you is simple.)",
+    "options": [
+     "per che",
+     "per cui",
+     "il quale"
+    ],
+    "answer": "per cui",
+    "explain": "You write for a reason, so you need the preposition per plus cui. Che never follows per in a relative clause."
+   },
+   {
+    "type": "build",
+    "en": "If I had known, I wouldn't have gone out.",
+    "answer": "Se l'avessi saputo, non sarei uscito",
+    "alts": [
+     "Non sarei uscito, se l'avessi saputo"
+    ],
+    "distractors": [
+     "avrei",
+     "fossi"
+    ],
+    "explain": "An unreal past needs the pluperfect subjunctive after se and the past conditional in the result. Uscire takes essere, so it is sarei uscito."
+   },
+   {
+    "type": "translate_to",
+    "prompt": "The book I'm reading is very interesting.",
+    "answers": [
+     "Il libro che sto leggendo è molto interessante",
+     "Il libro che leggo è molto interessante",
+     "È molto interessante il libro che sto leggendo"
+    ],
+    "explain": "English can leave out 'that', but Italian must have che. It is the direct object of leggere, so no preposition is needed."
+   },
+   {
+    "type": "choice",
+    "prompt": "Complete: 'Se avessi seguito i tuoi consigli, adesso non ___ in questa situazione.' (now I wouldn't be)",
+    "options": [
+     "fossi",
+     "sarò stato",
+     "ero stato",
+     "sarei"
+    ],
+    "answer": "sarei",
+    "explain": "The condition is in the past but the result is about now, so use the present conditional sarei. Fossi can only go in the se half."
+   }
+  ]
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "es-p-adv-01",
+  "cat": "social",
+  "level": "C1",
+  "text": "Dicho esto...",
+  "en": "That said...",
+  "say": "DEE-choh EHS-toh",
+  "register": "conversational",
+  "ex": {
+   "text": "El plan es bueno. Dicho esto, hay riesgos.",
+   "en": "The plan is good. That said, there are risks."
+  },
+  "note": "Useful for adding a \"but\" politely after agreeing."
+ },
+ {
+  "id": "es-p-adv-02",
+  "cat": "work",
+  "level": "C1",
+  "text": "Me consta que...",
+  "en": "I know for a fact that...",
+  "say": "meh KOHNS-tah keh",
+  "register": "formal",
+  "ex": {
+   "text": "Me consta que hicieron todo lo posible.",
+   "en": "I know for a fact that they did everything they could."
+  },
+  "note": "Stronger than \"creo que\": you have good reason to be sure."
+ },
+ {
+  "id": "es-p-adv-03",
+  "cat": "social",
+  "level": "C1",
+  "text": "No es para tanto",
+  "en": "It's not that big a deal",
+  "say": "noh ehs PAH-rah TAHN-toh",
+  "register": "conversational",
+  "ex": {
+   "text": "Tranquilo, no es para tanto.",
+   "en": "Relax, it's not that big a deal."
+  },
+  "note": "It can sound dismissive if the other person is really upset."
+ },
+ {
+  "id": "es-p-adv-04",
+  "cat": "casual",
+  "level": "C1",
+  "text": "dar en el clavo",
+  "en": "to hit the nail on the head",
+  "say": "dahr ehn ehl KLAH-boh",
+  "register": "informal",
+  "ex": {
+   "text": "Has dado en el clavo con ese comentario.",
+   "en": "You hit the nail on the head with that comment."
+  },
+  "note": "Literally \"to hit the nail\"."
+ },
+ {
+  "id": "es-p-adv-05",
+  "cat": "casual",
+  "level": "C1",
+  "text": "irse por las ramas",
+  "en": "to beat around the bush",
+  "say": "EER-seh pohr lahs RRAH-mahs",
+  "register": "informal",
+  "ex": {
+   "text": "No te vayas por las ramas y dime la verdad.",
+   "en": "Don't beat around the bush, tell me the truth."
+  },
+  "note": "Literally \"to go off along the branches\"."
+ },
+ {
+  "id": "es-p-adv-06",
+  "cat": "work",
+  "level": "C1",
+  "text": "Quedo a la espera de su respuesta",
+  "en": "I look forward to your reply",
+  "say": "KEH-doh ah lah ehs-PEH-rah deh soo rrehs-PWEHS-tah",
+  "register": "formal",
+  "ex": {
+   "text": "Le adjunto el contrato y quedo a la espera de su respuesta.",
+   "en": "I attach the contract and look forward to your reply."
+  },
+  "note": "A standard way to close a formal email."
+ }
+]

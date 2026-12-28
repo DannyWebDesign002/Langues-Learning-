@@ -1,0 +1,244 @@
+[
+ {
+  "id": "it-g-c1-implicit-clauses",
+  "level": "C1",
+  "order": 4,
+  "area": "connectors",
+  "title": "Saying more with less: essendo, avendo finito, una volta arrivati...",
+  "summary": "Join ideas elegantly with the gerund, the past participle and the infinitive.",
+  "sections": [
+   {
+    "heading": "The gerund",
+    "body": "The gerund (**-ando**, **-endo**) can give a reason, a way of doing something or a condition: *Essendo stanco, sono andato a letto*. Its subject is normally the same as in the main sentence."
+   },
+   {
+    "heading": "The past gerund",
+    "body": "Use **avendo** or **essendo** plus a past participle when the first action is already finished: *Avendo finito, sono uscita*. With **essendo** the participle agrees: *Essendo arrivata tardi, Anna ha perso il treno*."
+   },
+   {
+    "heading": "The past participle alone",
+    "body": "The participle can stand alone, often after **una volta** or **appena**: *Finita la cena, siamo usciti*. It agrees with the thing that was finished: *finita la cena*, *finiti i compiti*."
+   },
+   {
+    "heading": "Infinitives after prepositions",
+    "body": "**Prima di** goes with the infinitive. **Dopo** needs the past infinitive.",
+    "table": {
+     "head": [
+      "Meaning",
+      "Form",
+      "Example"
+     ],
+     "rows": [
+      [
+       "before doing",
+       "prima di + infinitive",
+       "prima di uscire"
+      ],
+      [
+       "after doing",
+       "dopo + avere/essere + participle",
+       "dopo aver mangiato"
+      ],
+      [
+       "without doing",
+       "senza + infinitive",
+       "senza dire niente"
+      ],
+      [
+       "since, because",
+       "gerund",
+       "essendo tardi"
+      ],
+      [
+       "having done",
+       "avendo/essendo + participle",
+       "avendo capito"
+      ],
+      [
+       "once done",
+       "participle",
+       "finita la cena"
+      ]
+     ]
+    }
+   }
+  ],
+  "examples": [
+   {
+    "text": "Essendo malato, non è venuto.",
+    "en": "As he was ill, he didn't come."
+   },
+   {
+    "text": "Avendo già visto il film, sono rimasta a casa.",
+    "en": "Having already seen the film, I stayed at home."
+   },
+   {
+    "text": "Finita la lezione, siamo andati al bar.",
+    "en": "Once the lesson was over, we went to the bar."
+   },
+   {
+    "text": "Dopo aver letto la lettera, si è messa a piangere.",
+    "en": "After reading the letter, she started crying."
+   },
+   {
+    "text": "Se n'è andato senza salutare.",
+    "en": "He left without saying goodbye."
+   },
+   {
+    "text": "Sbagliando si impara.",
+    "en": "You learn by making mistakes."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Dopo mangiare, sono uscito.",
+    "right": "Dopo aver mangiato, sono uscito.",
+    "why": "After dopo, Italian uses the past infinitive: aver mangiato, essere uscito."
+   },
+   {
+    "wrong": "Finito la cena, siamo usciti.",
+    "right": "Finita la cena, siamo usciti.",
+    "why": "The participle agrees with la cena, so it is feminine: finita."
+   },
+   {
+    "wrong": "Ho visto Marco uscendo dal cinema (meaning Marco was leaving).",
+    "right": "Ho visto Marco che usciva dal cinema.",
+    "why": "The gerund normally refers to the subject, so the first sentence means that I was leaving."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "Complete: \"___ tardi, abbiamo preso un taxi\" (As it was late, we took a taxi).",
+    "options": [
+     "Essendo",
+     "Avendo",
+     "Stato",
+     "Dopo"
+    ],
+    "answer": "Essendo",
+    "explain": "The expression is essere tardi, so the gerund is essendo."
+   },
+   {
+    "type": "fill",
+    "prompt": "Dopo ___ mangiato, abbiamo fatto una passeggiata.",
+    "en": "After eating, we went for a walk.",
+    "answers": [
+     "aver",
+     "avere"
+    ],
+    "explain": "Dopo takes the past infinitive. Avere usually drops its final -e: aver mangiato.",
+    "hint": "avere"
+   },
+   {
+    "type": "translate_to",
+    "prompt": "Before leaving, I called my mother. (use \"uscire\")",
+    "answers": [
+     "Prima di uscire ho chiamato mia madre",
+     "Prima di uscire ho telefonato a mia madre",
+     "Prima di uscire ho chiamato mia mamma",
+     "Ho chiamato mia madre prima di uscire",
+     "Ho telefonato a mia madre prima di uscire"
+    ],
+    "explain": "When both actions have the same subject, use prima di plus the infinitive."
+   },
+   {
+    "type": "translate_from",
+    "prompt": "Non avendo soldi, sono rimasto a casa.",
+    "answers": [
+     "Not having any money, I stayed at home",
+     "As I had no money, I stayed at home",
+     "Having no money, I stayed at home",
+     "Since I had no money, I stayed at home",
+     "Because I had no money, I stayed at home",
+     "As I didn't have any money, I stayed at home"
+    ],
+    "explain": "The gerund gives the reason. Non goes before it."
+   },
+   {
+    "type": "build",
+    "en": "He left without saying anything.",
+    "answer": "È uscito senza dire niente",
+    "explain": "Senza is followed directly by the infinitive.",
+    "distractors": [
+     "dicendo",
+     "di"
+    ]
+   },
+   {
+    "type": "choice",
+    "prompt": "Complete: \"___ i compiti, i bambini sono andati a giocare\" (Once their homework was finished, the children went to play).",
+    "options": [
+     "Finiti",
+     "Finito",
+     "Finita",
+     "Finite"
+    ],
+    "answer": "Finiti",
+    "explain": "The participle agrees with i compiti: masculine plural."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "fill",
+    "prompt": "___ perso le chiavi, ho dovuto chiamare un fabbro.",
+    "en": "Having lost my keys, I had to call a locksmith.",
+    "answers": [
+     "Avendo"
+    ],
+    "explain": "Perdere takes avere, so the past gerund is avendo perso.",
+    "hint": "avere"
+   },
+   {
+    "type": "choice",
+    "prompt": "Complete: \"Essendo ___ in ritardo, Maria ha perso l'inizio\" (Having arrived late, Maria missed the beginning).",
+    "options": [
+     "arrivata",
+     "arrivato",
+     "arrivando",
+     "arrivare"
+    ],
+    "answer": "arrivata",
+    "explain": "After essendo the participle agrees with the subject, Maria."
+   },
+   {
+    "type": "translate_to",
+    "prompt": "After reading the book, I saw the film. (use \"dopo\")",
+    "answers": [
+     "Dopo aver letto il libro ho visto il film",
+     "Dopo avere letto il libro ho visto il film",
+     "Ho visto il film dopo aver letto il libro",
+     "Ho visto il film dopo avere letto il libro",
+     "Dopo aver letto il libro ho guardato il film"
+    ],
+    "explain": "Dopo needs the past infinitive: aver letto."
+   },
+   {
+    "type": "build",
+    "en": "Once the film was over, we went home.",
+    "answer": "Finito il film siamo tornati a casa",
+    "explain": "The participle stands alone and agrees with il film.",
+    "alts": [
+     "Siamo tornati a casa finito il film"
+    ],
+    "distractors": [
+     "finendo",
+     "finita"
+    ]
+   },
+   {
+    "type": "translate_from",
+    "prompt": "Sbagliando si impara.",
+    "answers": [
+     "You learn by making mistakes",
+     "We learn by making mistakes",
+     "One learns by making mistakes",
+     "You learn from your mistakes",
+     "We learn from our mistakes",
+     "You learn from mistakes"
+    ],
+    "explain": "The gerund says how something happens: by making mistakes."
+   }
+  ]
+ }
+]
