@@ -1,0 +1,38 @@
+{
+ "rev": 1,
+ "profile": {
+  "name": "",
+  "lang": "es",
+  "goal": 20,
+  "interests": [],
+  "corrections": "each",
+  "showEnglish": false,
+  "rate": 0.9
+ },
+ "es": {
+  "level": "A1",
+  "difficulties": [],
+  "lessons": {},
+  "cards": [],
+  "log": [],
+  "activity": {},
+  "last": {
+   "hash": "#/talk/9e39b04fc781545d",
+   "label": "Travel with Inés",
+   "t": 1798516246392
+  },
+  "daily": null,
+  "rounds": {}
+ },
+ "it": {
+  "level": "A1",
+  "difficulties": [],
+  "lessons": {},
+  "cards": [],
+  "log": [],
+  "activity": {},
+  "last": null,
+  "daily": null,
+  "rounds": {}
+ }
+}

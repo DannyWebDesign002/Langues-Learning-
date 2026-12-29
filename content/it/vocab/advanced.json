@@ -1,0 +1,266 @@
+[
+ {
+  "id": "it-v-adv-01",
+  "topic": "food",
+  "level": "C1",
+  "text": "il palato",
+  "en": "palate",
+  "say": "eel pah-LAH-toh",
+  "ex": {
+   "text": "Ha un palato molto raffinato.",
+   "en": "He has a very refined palate."
+  }
+ },
+ {
+  "id": "it-v-adv-02",
+  "topic": "food",
+  "level": "C1",
+  "text": "stucchevole",
+  "en": "sickly sweet, cloying",
+  "say": "stook-KEH-voh-leh",
+  "ex": {
+   "text": "Questa torta è un po' stucchevole.",
+   "en": "This cake is a bit sickly."
+  }
+ },
+ {
+  "id": "it-v-adv-03",
+  "topic": "travel",
+  "level": "C1",
+  "text": "spaesato",
+  "en": "lost, out of place",
+  "say": "spah-eh-ZAH-toh",
+  "ex": {
+   "text": "I primi giorni a Milano mi sentivo spaesato.",
+   "en": "In my first days in Milan I felt out of place."
+  }
+ },
+ {
+  "id": "it-v-adv-04",
+  "topic": "travel",
+  "level": "C1",
+  "text": "girovagare",
+  "en": "to wander around",
+  "say": "jee-roh-vah-GAH-reh",
+  "ex": {
+   "text": "Abbiamo passato il pomeriggio a girovagare per il centro.",
+   "en": "We spent the afternoon wandering around the centre."
+  }
+ },
+ {
+  "id": "it-v-adv-05",
+  "topic": "home",
+  "level": "C1",
+  "text": "lo sfratto",
+  "en": "eviction",
+  "say": "loh SFRAHT-toh",
+  "ex": {
+   "text": "Hanno ricevuto lo sfratto a gennaio.",
+   "en": "They received the eviction notice in January."
+  }
+ },
+ {
+  "id": "it-v-adv-06",
+  "topic": "family",
+  "level": "C1",
+  "text": "il legame",
+  "en": "bond, tie",
+  "say": "eel leh-GAH-meh",
+  "ex": {
+   "text": "C'è un legame molto forte tra i due fratelli.",
+   "en": "There is a very strong bond between the two brothers."
+  }
+ },
+ {
+  "id": "it-v-adv-07",
+  "topic": "work",
+  "level": "C1",
+  "text": "la gavetta",
+  "en": "working your way up",
+  "say": "lah gah-VEHT-tah",
+  "ex": {
+   "text": "Ha fatto tanta gavetta prima di avere successo.",
+   "en": "She spent a long time working her way up before she succeeded."
+  }
+ },
+ {
+  "id": "it-v-adv-08",
+  "topic": "work",
+  "level": "C1",
+  "text": "svolgere",
+  "en": "to carry out, to perform",
+  "say": "ZVOHL-jeh-reh",
+  "ex": {
+   "text": "Svolge un ruolo fondamentale nella squadra.",
+   "en": "He plays a key role in the team."
+  }
+ },
+ {
+  "id": "it-v-adv-09",
+  "topic": "work",
+  "level": "C1",
+  "text": "lungimirante",
+  "en": "far-sighted",
+  "say": "loon-jee-mee-RAHN-teh",
+  "ex": {
+   "text": "È stata una scelta lungimirante.",
+   "en": "It was a far-sighted choice."
+  }
+ },
+ {
+  "id": "it-v-adv-10",
+  "topic": "hobbies",
+  "level": "C1",
+  "text": "assorto",
+  "en": "absorbed, engrossed",
+  "say": "ahs-SOHR-toh",
+  "ex": {
+   "text": "Era assorto nella lettura e non mi ha sentito.",
+   "en": "He was absorbed in his reading and did not hear me."
+  }
+ },
+ {
+  "id": "it-v-adv-11",
+  "topic": "feelings",
+  "level": "C1",
+  "text": "lo sgomento",
+  "en": "dismay",
+  "say": "loh zgoh-MEHN-toh",
+  "ex": {
+   "text": "La notizia ha suscitato sgomento.",
+   "en": "The news caused dismay."
+  }
+ },
+ {
+  "id": "it-v-adv-12",
+  "topic": "feelings",
+  "level": "C1",
+  "text": "la diffidenza",
+  "en": "mistrust, wariness",
+  "say": "lah deef-fee-DEHN-tsah",
+  "ex": {
+   "text": "All'inizio mi guardavano con diffidenza.",
+   "en": "At first they looked at me with mistrust."
+  }
+ },
+ {
+  "id": "it-v-adv-13",
+  "topic": "feelings",
+  "level": "C1",
+  "text": "struggente",
+  "en": "poignant, heart-rending",
+  "say": "strood-JEHN-teh",
+  "ex": {
+   "text": "È una canzone d'amore struggente.",
+   "en": "It is a heart-rending love song."
+  }
+ },
+ {
+  "id": "it-v-adv-14",
+  "topic": "time",
+  "level": "C1",
+  "text": "effimero",
+  "en": "short-lived, fleeting",
+  "say": "ehf-FEE-meh-roh",
+  "ex": {
+   "text": "Il successo può essere effimero.",
+   "en": "Success can be short-lived."
+  }
+ },
+ {
+  "id": "it-v-adv-15",
+  "topic": "time",
+  "level": "C1",
+  "text": "man mano",
+  "en": "gradually, little by little",
+  "say": "mahn MAH-noh",
+  "ex": {
+   "text": "Man mano ho capito come funzionava.",
+   "en": "Little by little I understood how it worked."
+  }
+ },
+ {
+  "id": "it-v-adv-16",
+  "topic": "body",
+  "level": "C1",
+  "text": "spossato",
+  "en": "exhausted, worn out",
+  "say": "spohs-SAH-toh",
+  "ex": {
+   "text": "Dopo la febbre mi sentivo spossato.",
+   "en": "After the fever I felt worn out."
+  }
+ },
+ {
+  "id": "it-v-adv-17",
+  "topic": "city",
+  "level": "C1",
+  "text": "il degrado",
+  "en": "decay, neglect",
+  "say": "eel deh-GRAH-doh",
+  "ex": {
+   "text": "Gli abitanti protestano contro il degrado del quartiere.",
+   "en": "Residents are protesting about the neglect of the neighbourhood."
+  }
+ },
+ {
+  "id": "it-v-adv-18",
+  "topic": "verbs",
+  "level": "C1",
+  "text": "sminuire",
+  "en": "to belittle, to play down",
+  "say": "zmee-noo-EE-reh",
+  "ex": {
+   "text": "Non sminuire i tuoi risultati.",
+   "en": "Don't play down your achievements."
+  }
+ },
+ {
+  "id": "it-v-adv-19",
+  "topic": "verbs",
+  "level": "C1",
+  "text": "suscitare",
+  "en": "to arouse, to provoke",
+  "say": "soosh-shee-TAH-reh",
+  "ex": {
+   "text": "Il film ha suscitato molte polemiche.",
+   "en": "The film provoked a lot of controversy."
+  }
+ },
+ {
+  "id": "it-v-adv-20",
+  "topic": "verbs",
+  "level": "C1",
+  "text": "ribadire",
+  "en": "to repeat firmly, to reiterate",
+  "say": "ree-bah-DEE-reh",
+  "ex": {
+   "text": "Vorrei ribadire quello che ho detto ieri.",
+   "en": "I would like to reiterate what I said yesterday."
+  }
+ },
+ {
+  "id": "it-v-adv-21",
+  "topic": "relationships",
+  "level": "C1",
+  "text": "confidarsi con",
+  "en": "to confide in",
+  "say": "kohn-fee-DAHR-see kohn",
+  "ex": {
+   "text": "Si confida solo con sua sorella.",
+   "en": "She only confides in her sister."
+  }
+ },
+ {
+  "id": "it-v-adv-22",
+  "topic": "relationships",
+  "level": "C1",
+  "text": "la complicità",
+  "en": "closeness, mutual understanding",
+  "say": "lah kohm-plee-chee-TAH",
+  "ex": {
+   "text": "Tra loro c'è una grande complicità.",
+   "en": "They understand each other very well."
+  }
+ }
+]

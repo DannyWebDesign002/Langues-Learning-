@@ -1,0 +1,83 @@
+[
+  {
+    "id": "it-g-b2-trapassato", "level": "B2", "order": 2, "area": "past",
+    "title": "Trapassato prossimo and choosing past tenses",
+    "summary": "You'll be able to tell a story with several layers: what had happened before, what was going on, and what happened next.",
+    "sections": [
+      { "heading": "The past before the past", "body": "The trapassato prossimo is the English 'had done'. Use it for something that was already finished when another past event happened: *Quando sono arrivato, il treno **era già partito*** (When I arrived, the train had already left)." },
+      { "heading": "How to form it", "body": "Use the **imperfetto** of *avere* or *essere* plus the participle. The choice of helper and the agreement work just as in the passato prossimo.",
+        "table": { "head": ["", "mangiare", "andare", "alzarsi"], "rows": [["io", "avevo mangiato", "ero andato/a", "mi ero alzato/a"], ["tu", "avevi mangiato", "eri andato/a", "ti eri alzato/a"], ["lui / lei / Lei", "aveva mangiato", "era andato/a", "si era alzato/a"], ["noi", "avevamo mangiato", "eravamo andati/e", "ci eravamo alzati/e"], ["voi", "avevate mangiato", "eravate andati/e", "vi eravate alzati/e"], ["loro", "avevano mangiato", "erano andati/e", "si erano alzati/e"]] } },
+      { "heading": "Three layers of a story", "body": "Ask yourself what each verb is doing in the story, then pick the tense.",
+        "table": { "head": ["Layer", "Tense", "Example"], "rows": [["what happened", "passato prossimo", "Ho chiamato Lucia."], ["the background", "imperfetto", "Era tardi e pioveva."], ["what had happened earlier", "trapassato prossimo", "Avevo perso le chiavi."]] } },
+      { "heading": "A tense you'll read", "body": "In novels and history books you'll meet the **passato remoto**: *andò* (he/she went), *disse* (he/she said), *fu* (he/she was). It does the job of the passato prossimo. In conversation many Italians rarely use it, although it is common in parts of the South, so it's enough to recognise it." }
+    ],
+    "examples": [
+      { "text": "Quando siamo arrivati, il film era già cominciato.", "en": "When we arrived, the film had already started." },
+      { "text": "Non avevo mai visto un posto così bello.", "en": "I had never seen such a beautiful place." },
+      { "text": "Ero stanca perché avevo dormito male.", "en": "I was tired because I had slept badly." },
+      { "text": "Mi ha detto che aveva cambiato lavoro.", "en": "He told me he had changed jobs." },
+      { "text": "Pioveva e avevo dimenticato l'ombrello.", "en": "It was raining and I had forgotten my umbrella." },
+      { "text": "Ci eravamo appena seduti quando è suonato il telefono.", "en": "We had just sat down when the phone rang." }
+    ],
+    "mistakes": [
+      { "wrong": "Quando sono arrivato, Anna è già uscita.", "right": "Quando sono arrivato, Anna era già uscita.", "why": "Anna left before you arrived, so her action needs the trapassato." },
+      { "wrong": "Avevo andato a letto presto.", "right": "Ero andato a letto presto.", "why": "Andare takes essere in every compound tense." },
+      { "wrong": "Non ho mangiato perché ho avuto già cenato.", "right": "Non ho mangiato perché avevo già cenato.", "why": "The helper is in the imperfetto: avevo, not ho avuto." }
+    ],
+    "exercises": [
+      { "type": "choice", "prompt": "Complete: 'Siamo arrivati in stazione alle dieci, ma il treno ___ alle nove e mezza.' (had left)", "options": ["era partito", "partiva", "aveva partito", "parte"], "answer": "era partito", "explain": "The train left before you got there, so use the trapassato. Partire takes essere, not avere." },
+      { "type": "fill", "prompt": "Non avevo fame perché ___ un panino poco prima.", "en": "I wasn't hungry because I had eaten a sandwich shortly before.", "answers": ["avevo mangiato"], "hint": "mangiare (two words)", "explain": "Eating came first, so it needs the trapassato." },
+      { "type": "translate_to", "prompt": "I had never been to Italy before.", "answers": ["Non ero mai stato in Italia prima", "Non ero mai stata in Italia prima", "Non ero mai stato in Italia", "Non ero mai stata in Italia", "Prima non ero mai stato in Italia", "Prima non ero mai stata in Italia"], "explain": "Essere takes essere as its helper, so it is ero stato, or ero stata for a woman. Mai goes between the two parts." },
+      { "type": "translate_from", "prompt": "Mi ha chiesto se avevo capito.", "answers": ["He asked me if I had understood", "She asked me if I had understood", "He asked me whether I had understood", "She asked me whether I had understood", "He asked if I had understood", "She asked if I had understood"], "explain": "Avevo capito is 'I had understood'. The subject of ha chiesto can be he or she." },
+      { "type": "build", "en": "When I called, they had already gone out.", "answer": "Quando ho chiamato, erano già usciti", "alts": ["Erano già usciti quando ho chiamato"], "distractors": ["sono", "avevano"], "explain": "They left before the call, so use the trapassato. Uscire takes essere, so avevano is wrong." },
+      { "type": "choice", "prompt": "Which sentence means 'I was tired because I had worked all day'?", "options": ["Sono stato stanco perché lavoravo tutto il giorno", "Ero stanco perché avevo lavorato tutto il giorno", "Ero stanco perché lavorerò tutto il giorno"], "answer": "Ero stanco perché avevo lavorato tutto il giorno", "explain": "Being tired is the background, so it is ero. The work came earlier, so it is avevo lavorato." }
+    ],
+    "quiz": [
+      { "type": "choice", "prompt": "Complete: 'Laura non è venuta al cinema perché ___ già quel film.' (she had already seen)", "options": ["ha visto", "vedeva", "aveva visto"], "answer": "aveva visto", "explain": "She saw the film before the cinema trip, so you need the trapassato." },
+      { "type": "fill", "prompt": "Quando mi sono svegliato, Marta era già ___.", "en": "When I woke up, Marta had already left.", "answers": ["uscita", "partita", "andata via"], "hint": "uscire", "explain": "Uscire takes essere, so the participle agrees with Marta and ends in -a." },
+      { "type": "translate_to", "prompt": "I had forgotten my phone at home.", "answers": ["Avevo dimenticato il telefono a casa", "Avevo dimenticato il cellulare a casa", "Avevo lasciato il telefono a casa", "Avevo lasciato il cellulare a casa", "Avevo dimenticato il mio telefono a casa", "Mi ero dimenticato il telefono a casa"], "explain": "Dimenticare takes avere, so use avevo plus the participle. The article il is enough where English says 'my'." },
+      { "type": "build", "en": "It was cold and the snow had covered everything.", "answer": "Faceva freddo e la neve aveva coperto tutto", "distractors": ["ha", "hanno"], "explain": "The cold is background, so it is faceva. The snow fell earlier, so it is aveva coperto, with the irregular participle of coprire." },
+      { "type": "translate_from", "prompt": "Ci eravamo conosciuti a una festa.", "answers": ["We had met at a party", "We'd met at a party"], "explain": "Conoscersi in a compound tense means to meet for the first time. Eravamo takes it one step further back in the past." }
+    ]
+  },
+  {
+    "id": "it-g-b2-passive-si", "level": "B2", "order": 3, "area": "pronouns",
+    "title": "The passive and the many uses of si",
+    "summary": "You'll be able to say what is done, what people do in general, and how things work.",
+    "sections": [
+      { "heading": "The passive with essere", "body": "Use **essere** in the tense you need plus the participle, which agrees with the subject. 'By' is **da**: *Il quadro è stato dipinto **da** Caravaggio* (The picture was painted by Caravaggio).",
+        "table": { "head": ["Tense", "Example", "English"], "rows": [["present", "La cena è servita alle otto.", "Dinner is served at eight."], ["passato prossimo", "La casa è stata venduta.", "The house has been sold."], ["imperfetto", "Le lettere erano scritte a mano.", "The letters were written by hand."], ["future", "I lavori saranno finiti a maggio.", "The work will be finished in May."]] } },
+      { "heading": "Venire and andare", "body": "**Venire** can replace *essere* in simple tenses and stresses the action: *La porta viene chiusa alle dieci* (The door gets closed at ten). **Andare** + participle means 'must be': *Il vino bianco va servito freddo* (White wine should be served cold)." },
+      { "heading": "Si + a thing: 'is done'", "body": "In conversation Italians often prefer **si** to the passive. The verb agrees with the thing: *Qui **si vende** pane* (Bread is sold here), *Qui **si vendono** libri* (Books are sold here). You can't add 'by someone' to this form." },
+      { "heading": "Si = people in general", "body": "With no object, **si** + the *lui/lei* form means 'one', 'you' or 'people': *Qui si mangia bene* (You eat well here). Adjectives are then masculine plural: *Quando si è stanch**i**...* (When you're tired...). With a reflexive verb, *si si* becomes **ci si**: *Ci si alza presto* (People get up early)." }
+    ],
+    "examples": [
+      { "text": "In questo ristorante si mangia benissimo.", "en": "You eat really well in this restaurant." },
+      { "text": "Come si dice 'cheers' in italiano?", "en": "How do you say 'cheers' in Italian?" },
+      { "text": "Da qui si vedono le montagne.", "en": "You can see the mountains from here." },
+      { "text": "Il ponte è stato costruito nel 1950.", "en": "The bridge was built in 1950." },
+      { "text": "Questo modulo va compilato in stampatello.", "en": "This form must be filled in using block capitals." },
+      { "text": "In vacanza ci si diverte sempre.", "en": "People always have fun on holiday." }
+    ],
+    "mistakes": [
+      { "wrong": "Qui si vende libri usati.", "right": "Qui si vendono libri usati.", "why": "The verb agrees with the thing. Libri is plural, so use vendono." },
+      { "wrong": "La torta è stata fatta per mia nonna. (meaning: she made it)", "right": "La torta è stata fatta da mia nonna.", "why": "'By' in a passive sentence is da. With per, the cake was made for her." },
+      { "wrong": "In estate si si alza tardi.", "right": "In estate ci si alza tardi.", "why": "Two si together are not possible. The first one becomes ci." }
+    ],
+    "exercises": [
+      { "type": "choice", "prompt": "Complete: 'In Svizzera ___ quattro lingue.' (Four languages are spoken in Switzerland.)", "options": ["si parla", "ci si parla", "si parlano"], "answer": "si parlano", "explain": "Quattro lingue is plural, so the verb must be plural too. Si parla would go with one language." },
+      { "type": "fill", "prompt": "Queste foto sono state ___ da mio fratello.", "en": "These photos were taken by my brother.", "answers": ["scattate", "fatte"], "hint": "scattare", "explain": "In the passive, the participle agrees with the subject. Foto is feminine plural, so it ends in -e." },
+      { "type": "translate_to", "prompt": "How do you say 'fork' in Italian?", "answers": ["Come si dice 'fork' in italiano?", "Come si dice in italiano 'fork'?", "In italiano come si dice 'fork'?"], "explain": "This 'you' means people in general, so Italian uses si. Come dici would ask what one particular person says." },
+      { "type": "translate_from", "prompt": "Qui non si può fumare.", "answers": ["You can't smoke here", "Smoking is not allowed here", "Smoking isn't allowed here", "You're not allowed to smoke here", "One can't smoke here", "You cannot smoke here"], "explain": "Si può + infinitive means that something is allowed. It is about everyone, not one person." },
+      { "type": "build", "en": "The restaurant was opened by two brothers.", "answer": "Il ristorante è stato aperto da due fratelli", "distractors": ["per", "ha"], "explain": "The past passive is è stato plus the participle. 'By' is da, not per." },
+      { "type": "choice", "prompt": "What does 'La pasta va cotta al dente' mean?", "options": ["Pasta should be cooked al dente", "The pasta is going to cook al dente", "The pasta was cooked al dente", "The pasta goes well al dente"], "answer": "Pasta should be cooked al dente", "explain": "Andare + participle means that something should or must be done. It has nothing to do with going." }
+    ],
+    "quiz": [
+      { "type": "fill", "prompt": "Da questa finestra si ___ il mare.", "en": "You can see the sea from this window.", "answers": ["vede"], "hint": "vedere, present", "explain": "Il mare is singular, so the verb is singular. With le montagne it would be si vedono." },
+      { "type": "choice", "prompt": "Complete: 'Quando si è ___, si dorme male.' (When you're nervous, you sleep badly.)", "options": ["nervosi", "nervoso", "nervosa"], "answer": "nervosi", "explain": "With the general si, the verb is singular but the adjective is masculine plural." },
+      { "type": "translate_to", "prompt": "The house has been sold.", "answers": ["La casa è stata venduta", "È stata venduta la casa", "Hanno venduto la casa"], "explain": "Casa is feminine, so both stata and venduta end in -a. Italians also say hanno venduto, with an unnamed 'they'." },
+      { "type": "build", "en": "You eat well and spend little here.", "answer": "Qui si mangia bene e si spende poco", "alts": ["Si mangia bene e si spende poco qui"], "distractors": ["mangiano", "ci"], "explain": "There is no object for the verbs to agree with, so both stay singular after si." },
+      { "type": "translate_from", "prompt": "Il museo viene chiuso alle sei.", "answers": ["The museum is closed at six", "The museum gets closed at six", "The museum closes at six", "They close the museum at six"], "explain": "Venire + participle is a passive that stresses the action of closing. È chiuso could also just mean that it isn't open." }
+    ]
+  }
+]

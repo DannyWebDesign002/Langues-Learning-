@@ -1,0 +1,340 @@
+[
+ {
+  "id": "es-v-slang-01",
+  "topic": "slang",
+  "level": "A2",
+  "text": "el tío",
+  "en": "guy / bloke / mate",
+  "say": "ehl TEE-oh",
+  "ex": {
+   "text": "Ese tío trabaja en mi oficina.",
+   "en": "That guy works in my office."
+  },
+  "note": "Spain, informal. Literally \"uncle\". The feminine is \"la tía\". Friends also call each other \"tío\" and \"tía\"."
+ },
+ {
+  "id": "es-v-slang-02",
+  "topic": "slang",
+  "level": "A2",
+  "text": "el finde",
+  "en": "the weekend",
+  "say": "ehl FEEN-deh",
+  "ex": {
+   "text": "¿Qué haces este finde?",
+   "en": "What are you doing this weekend?"
+  },
+  "note": "Spain, and also heard in Argentina and other countries. Short for \"fin de semana\". Informal but harmless."
+ },
+ {
+  "id": "es-v-slang-03",
+  "topic": "slang",
+  "level": "B1",
+  "text": "el curro",
+  "en": "work / job",
+  "say": "ehl KOO-rroh",
+  "ex": {
+   "text": "Salgo del curro a las seis.",
+   "en": "I finish work at six."
+  },
+  "note": "Spain, informal. Fine with friends and close colleagues."
+ },
+ {
+  "id": "es-v-slang-04",
+  "topic": "slang",
+  "level": "B1",
+  "text": "currar",
+  "en": "to work",
+  "say": "koo-RRAHR",
+  "ex": {
+   "text": "Mañana no curro.",
+   "en": "I'm not working tomorrow."
+  },
+  "note": "Spain, informal. In Argentina it means \"to con someone\"."
+ },
+ {
+  "id": "es-v-slang-05",
+  "topic": "slang",
+  "level": "A2",
+  "text": "la pasta",
+  "en": "money / cash",
+  "say": "lah PAHS-tah",
+  "ex": {
+   "text": "No tengo pasta para el taxi.",
+   "en": "I haven't got the cash for a taxi."
+  },
+  "note": "Spain, informal. The same word as the Italian food."
+ },
+ {
+  "id": "es-v-slang-06",
+  "topic": "slang",
+  "level": "B1",
+  "text": "el pavo",
+  "en": "euro (slang, like \"buck\")",
+  "say": "ehl PAH-boh",
+  "ex": {
+   "text": "La entrada cuesta veinte pavos.",
+   "en": "The ticket costs twenty euros."
+  },
+  "note": "Spain, informal. Literally \"turkey\". Almost always plural with prices."
+ },
+ {
+  "id": "es-v-slang-07",
+  "topic": "slang",
+  "level": "B1",
+  "text": "majo",
+  "en": "nice / friendly",
+  "say": "MAH-hoh",
+  "ex": {
+   "text": "Tu hermana es muy maja.",
+   "en": "Your sister is really nice."
+  },
+  "note": "Spain, colloquial and polite enough for anyone. Mostly for people, sometimes for places or things. Not for food or weather."
+ },
+ {
+  "id": "es-v-slang-08",
+  "topic": "slang",
+  "level": "B1",
+  "text": "cutre",
+  "en": "shabby / tacky",
+  "say": "KOO-treh",
+  "ex": {
+   "text": "El hotel era muy cutre, pero barato.",
+   "en": "The hotel was really shabby, but cheap."
+  },
+  "note": "Spain, informal. For places, clothes or ideas that look cheap and badly done."
+ },
+ {
+  "id": "es-v-slang-09",
+  "topic": "slang",
+  "level": "B1",
+  "text": "flipar",
+  "en": "to be amazed / to be blown away",
+  "say": "flee-PAHR",
+  "ex": {
+   "text": "Vas a flipar con esta canción.",
+   "en": "You're going to be blown away by this song."
+  },
+  "note": "Spain, informal. \"¡Yo flipo!\" can also show annoyance: \"I can't believe this!\"."
+ },
+ {
+  "id": "es-v-slang-10",
+  "topic": "slang",
+  "level": "B1",
+  "text": "ligar",
+  "en": "to flirt / to pull",
+  "say": "lee-GAHR",
+  "ex": {
+   "text": "Pablo siempre intenta ligar en las fiestas.",
+   "en": "Pablo always tries to pull at parties."
+  },
+  "note": "Spain and also Mexico, informal. \"Ligar con alguien\" is to flirt with someone or get off with them."
+ },
+ {
+  "id": "es-v-slang-11",
+  "topic": "slang",
+  "level": "B2",
+  "text": "la peña",
+  "en": "people / the crowd",
+  "say": "lah PEH-nyah",
+  "ex": {
+   "text": "Había mucha peña en el concierto.",
+   "en": "There were loads of people at the concert."
+  },
+  "note": "Spain, informal, mostly younger speakers. Also a group of friends or a fan club."
+ },
+ {
+  "id": "es-v-slang-12",
+  "topic": "slang",
+  "level": "B2",
+  "text": "el botellón",
+  "en": "outdoor drinking session",
+  "say": "ehl boh-teh-YOHN",
+  "ex": {
+   "text": "Los jóvenes hacen botellón en el parque.",
+   "en": "Young people have drinking sessions in the park."
+  },
+  "note": "Spain. Groups buy drinks in a shop and drink them outside. Banned in many cities."
+ },
+ {
+  "id": "es-v-slang-13",
+  "topic": "slang",
+  "level": "B2",
+  "text": "el marrón",
+  "en": "a hassle / a nasty job",
+  "say": "ehl mah-RROHN",
+  "ex": {
+   "text": "Me ha tocado a mí el marrón de decírselo.",
+   "en": "I got stuck with the nasty job of telling him."
+  },
+  "note": "Spain, informal. \"Comerse un marrón\" is to get landed with a problem."
+ },
+ {
+  "id": "es-v-slang-14",
+  "topic": "slang",
+  "level": "B2",
+  "text": "el bajón",
+  "en": "a low / a downer",
+  "say": "ehl bah-HOHN",
+  "ex": {
+   "text": "Después de las vacaciones siempre me da un bajón.",
+   "en": "After the holidays I always get a bit of a low."
+  },
+  "note": "Spain and Argentina, informal. A sudden drop in mood or energy."
+ },
+ {
+  "id": "es-v-slang-15",
+  "topic": "slang",
+  "level": "B2",
+  "text": "pijo",
+  "en": "posh / snobby",
+  "say": "PEE-hoh",
+  "ex": {
+   "text": "Es un barrio muy pijo.",
+   "en": "It's a very posh neighbourhood."
+  },
+  "note": "Spain, informal and a bit mocking. In Mexico the nearest word is \"fresa\"."
+ },
+ {
+  "id": "es-v-slang-16",
+  "topic": "slang",
+  "level": "A2",
+  "text": "el güey",
+  "en": "guy / dude",
+  "say": "ehl WEY",
+  "ex": {
+   "text": "Oye, güey, ¿dónde estás?",
+   "en": "Hey, dude, where are you?"
+  },
+  "note": "Mexico, very informal, between friends. In messages people write \"wey\". It can also mean \"idiot\"."
+ },
+ {
+  "id": "es-v-slang-17",
+  "topic": "slang",
+  "level": "B1",
+  "text": "la chamba",
+  "en": "work / job",
+  "say": "lah CHAHM-bah",
+  "ex": {
+   "text": "Mi primo está buscando chamba.",
+   "en": "My cousin is looking for a job."
+  },
+  "note": "Mexico and Peru, informal. All ages."
+ },
+ {
+  "id": "es-v-slang-18",
+  "topic": "slang",
+  "level": "B1",
+  "text": "la lana",
+  "en": "money / cash",
+  "say": "lah LAH-nah",
+  "ex": {
+   "text": "No traigo lana, ¿me prestas?",
+   "en": "I don't have any cash on me, can you lend me some?"
+  },
+  "note": "Mexico, informal. Literally \"wool\"."
+ },
+ {
+  "id": "es-v-slang-19",
+  "topic": "slang",
+  "level": "A2",
+  "text": "chido",
+  "en": "cool / great",
+  "say": "CHEE-doh",
+  "ex": {
+   "text": "Tu casa está muy chida.",
+   "en": "Your house is really cool."
+  },
+  "note": "Mexico, informal, between friends. \"¡Qué chido!\" means \"How cool!\"."
+ },
+ {
+  "id": "es-v-slang-20",
+  "topic": "slang",
+  "level": "B1",
+  "text": "el parcero",
+  "en": "mate / buddy",
+  "say": "ehl pahr-SEH-roh",
+  "ex": {
+   "text": "Hola, parcero, ¿todo bien?",
+   "en": "Hi, mate, everything OK?"
+  },
+  "note": "Colombia, informal. Often shortened to \"parce\"."
+ },
+ {
+  "id": "es-v-slang-21",
+  "topic": "slang",
+  "level": "B1",
+  "text": "el pana",
+  "en": "mate / buddy",
+  "say": "ehl PAH-nah",
+  "ex": {
+   "text": "Luis es mi pana desde el colegio.",
+   "en": "Luis has been my mate since school."
+  },
+  "note": "Venezuela, and also Ecuador and Puerto Rico. Informal and friendly."
+ },
+ {
+  "id": "es-v-slang-22",
+  "topic": "slang",
+  "level": "B1",
+  "text": "el laburo",
+  "en": "work / job",
+  "say": "ehl lah-BOO-roh",
+  "ex": {
+   "text": "Hoy tengo mucho laburo.",
+   "en": "I have a lot of work today."
+  },
+  "note": "Argentina and Uruguay, informal. From the Italian \"lavoro\"."
+ },
+ {
+  "id": "es-v-slang-23",
+  "topic": "slang",
+  "level": "B1",
+  "text": "la guita",
+  "en": "money / cash",
+  "say": "lah GEE-tah",
+  "ex": {
+   "text": "Hay que juntar guita para el viaje.",
+   "en": "We need to get some cash together for the trip."
+  },
+  "note": "Argentina and Uruguay, informal. The \"g\" is hard, as in \"geese\"."
+ },
+ {
+  "id": "es-v-slang-24",
+  "topic": "slang",
+  "level": "B1",
+  "text": "el pibe",
+  "en": "kid / guy",
+  "say": "ehl PEE-beh",
+  "ex": {
+   "text": "Ese pibe juega muy bien al fútbol.",
+   "en": "That kid plays football really well."
+  },
+  "note": "Argentina and Uruguay, informal. The feminine is \"la piba\"."
+ },
+ {
+  "id": "es-v-slang-25",
+  "topic": "slang",
+  "level": "B2",
+  "text": "la luca",
+  "en": "a thousand pesos",
+  "say": "lah LOO-kah",
+  "ex": {
+   "text": "El almuerzo me costó cinco lucas.",
+   "en": "Lunch cost me five thousand pesos."
+  },
+  "note": "Chile, Argentina and Colombia, informal. The standard word is \"mil\": cinco mil pesos."
+ },
+ {
+  "id": "es-v-slang-26",
+  "topic": "slang",
+  "level": "B2",
+  "text": "fome",
+  "en": "boring / dull",
+  "say": "FOH-meh",
+  "ex": {
+   "text": "La película era súper fome.",
+   "en": "The film was super boring."
+  },
+  "note": "Chile, informal but clean. Used for people, parties and jokes that fall flat."
+ }
+]

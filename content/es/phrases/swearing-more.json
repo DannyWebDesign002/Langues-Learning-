@@ -1,0 +1,415 @@
+[
+ {
+  "id": "es-p-swear2-01",
+  "cat": "swearing",
+  "level": "A2",
+  "strength": "mild",
+  "text": "¡Miércoles!",
+  "en": "Shoot! / Sugar!",
+  "say": "MYEHR-koh-lehs",
+  "register": "informal",
+  "ex": {
+   "text": "¡Miércoles! Se me ha olvidado el paraguas.",
+   "en": "Shoot! I've forgotten my umbrella."
+  },
+  "note": "Literally \"Wednesday\". It starts like \"mierda\" and swerves away just in time. Understood in many countries."
+ },
+ {
+  "id": "es-p-swear2-02",
+  "cat": "swearing",
+  "level": "A2",
+  "strength": "mild",
+  "text": "¡Caray!",
+  "en": "Gosh! / Good grief!",
+  "say": "kah-RAHY",
+  "register": "informal",
+  "ex": {
+   "text": "¡Caray, qué caro es este restaurante!",
+   "en": "Good grief, this restaurant is expensive!"
+  },
+  "note": "The harmless version of \"carajo\". Fine in front of anyone, in Spain and Latin America."
+ },
+ {
+  "id": "es-p-swear2-03",
+  "cat": "swearing",
+  "level": "B1",
+  "strength": "mild",
+  "text": "¡Me cago en la leche!",
+  "en": "Damn it!",
+  "say": "meh KAH-goh ehn lah LEH-cheh",
+  "register": "informal",
+  "ex": {
+   "text": "¡Me cago en la leche, he perdido el autobús otra vez!",
+   "en": "Damn it, I've missed the bus again!"
+  },
+  "note": "Literally \"I shit in the milk\". Spain. Vulgar if you look at the words, but one of the lighter options. Not for work."
+ },
+ {
+  "id": "es-p-swear2-04",
+  "cat": "swearing",
+  "level": "B1",
+  "strength": "mild",
+  "text": "¡Ni de coña!",
+  "en": "No bloody way!",
+  "say": "nee deh KOH-nyah",
+  "register": "informal",
+  "ex": {
+   "text": "¿Saltar en paracaídas? ¡Ni de coña!",
+   "en": "Go skydiving? No bloody way!"
+  },
+  "note": "Spain. \"Coña\" here means \"joking\". Casual rather than aggressive, but keep it for friends.",
+  "softer": "¡Ni hablar!"
+ },
+ {
+  "id": "es-p-swear2-05",
+  "cat": "swearing",
+  "level": "B2",
+  "strength": "mild",
+  "text": "¡Qué mamera!",
+  "en": "What a drag! / What a pain!",
+  "say": "keh mah-MEH-rah",
+  "register": "informal",
+  "ex": {
+   "text": "¡Qué mamera tener que madrugar mañana!",
+   "en": "What a drag having to get up early tomorrow!"
+  },
+  "note": "Colombia. Very common among friends, a little vulgar for some older people.",
+  "softer": "¡Qué pereza!"
+ },
+ {
+  "id": "es-p-swear2-06",
+  "cat": "swearing",
+  "level": "B1",
+  "strength": "strong",
+  "text": "¡Qué putada!",
+  "en": "That fucking sucks!",
+  "say": "keh poo-TAH-dah",
+  "register": "informal",
+  "ex": {
+   "text": "¿Te han robado la bici? ¡Qué putada!",
+   "en": "They stole your bike? That fucking sucks!"
+  },
+  "note": "Spain. Used to sympathise with bad luck, or to complain about a dirty trick. Friends only.",
+  "softer": "¡Qué faena!"
+ },
+ {
+  "id": "es-p-swear2-07",
+  "cat": "swearing",
+  "level": "B1",
+  "strength": "strong",
+  "text": "¡Qué coñazo!",
+  "en": "What a fucking bore!",
+  "say": "keh koh-NYAH-soh",
+  "register": "informal",
+  "ex": {
+   "text": "¡Qué coñazo de reunión! Han sido tres horas.",
+   "en": "What a fucking bore of a meeting! It was three hours."
+  },
+  "note": "Spain. For anything or anyone boring or annoying.",
+  "softer": "¡Qué rollo!"
+ },
+ {
+  "id": "es-p-swear2-08",
+  "cat": "swearing",
+  "level": "B1",
+  "strength": "strong",
+  "text": "¿Qué coño haces?",
+  "en": "What the fuck are you doing?",
+  "say": "keh KOH-nyoh AH-sehs",
+  "register": "informal",
+  "ex": {
+   "text": "¿Qué coño haces con mi móvil?",
+   "en": "What the fuck are you doing with my phone?"
+  },
+  "note": "Spain. \"Coño\" fits after any question word: ¿quién coño...?, ¿dónde coño...? It sounds angry.",
+  "softer": "¿Qué haces?"
+ },
+ {
+  "id": "es-p-swear2-09",
+  "cat": "swearing",
+  "level": "B1",
+  "strength": "strong",
+  "text": "No tengo ni puta idea",
+  "en": "I haven't got a fucking clue",
+  "say": "noh TEHN-goh nee POO-tah ee-DEH-ah",
+  "register": "informal",
+  "ex": {
+   "text": "No tengo ni puta idea de dónde he aparcado.",
+   "en": "I haven't got a fucking clue where I parked."
+  },
+  "note": "Very common in Spain and understood everywhere. Take out \"puta\" and you can say it to anyone.",
+  "softer": "No tengo ni idea"
+ },
+ {
+  "id": "es-p-swear2-10",
+  "cat": "swearing",
+  "level": "B2",
+  "strength": "strong",
+  "text": "Me la suda",
+  "en": "I don't give a fuck",
+  "say": "meh lah SOO-dah",
+  "register": "informal",
+  "ex": {
+   "text": "Me la suda lo que diga la gente.",
+   "en": "I don't give a fuck what people say."
+  },
+  "note": "Spain. Very dismissive. The \"la\" refers to a body part.",
+  "softer": "Me da igual"
+ },
+ {
+  "id": "es-p-swear2-11",
+  "cat": "swearing",
+  "level": "B1",
+  "strength": "strong",
+  "text": "Estoy jodido",
+  "en": "I'm fucked",
+  "say": "ehs-TOY hoh-DEE-doh",
+  "register": "informal",
+  "ex": {
+   "text": "Si no encuentro el pasaporte, estoy jodido.",
+   "en": "If I don't find my passport, I'm fucked."
+  },
+  "note": "Understood everywhere. A woman says \"jodida\". It can also mean that you feel terrible.",
+  "softer": "Estoy fastidiado"
+ },
+ {
+  "id": "es-p-swear2-12",
+  "cat": "swearing",
+  "level": "B2",
+  "strength": "strong",
+  "text": "¡Hay que tener cojones!",
+  "en": "That takes fucking nerve!",
+  "say": "ahy keh teh-NEHR koh-HOH-nehs",
+  "register": "informal",
+  "ex": {
+   "text": "Llega dos horas tarde y encima se queja. ¡Hay que tener cojones!",
+   "en": "He turns up two hours late and then he complains. That takes fucking nerve!"
+  },
+  "note": "Spain. Literally \"you need to have balls\". It can be real admiration, but it is often outrage.",
+  "softer": "¡Hay que tener cara!"
+ },
+ {
+  "id": "es-p-swear2-13",
+  "cat": "swearing",
+  "level": "B2",
+  "strength": "strong",
+  "text": "cojonudo",
+  "en": "fucking brilliant",
+  "say": "koh-hoh-NOO-doh",
+  "register": "informal",
+  "ex": {
+   "text": "Conozco un bar cojonudo cerca de aquí.",
+   "en": "I know a fucking brilliant bar near here."
+  },
+  "note": "Spain. Always positive, even though it comes from \"cojones\" (balls).",
+  "softer": "estupendo"
+ },
+ {
+  "id": "es-p-swear2-14",
+  "cat": "swearing",
+  "level": "B2",
+  "strength": "strong",
+  "text": "Eres la hostia",
+  "en": "You're fucking unbelievable",
+  "say": "EH-rehs lah OHS-tyah",
+  "register": "informal",
+  "ex": {
+   "text": "¿Has hecho la cena para todos? ¡Eres la hostia!",
+   "en": "You've made dinner for everyone? You're fucking unbelievable!"
+  },
+  "note": "Spain. Praise or criticism, depending on the tone. \"Hostia\" is the communion wafer, so religious people may be offended.",
+  "softer": "Eres increíble"
+ },
+ {
+  "id": "es-p-swear2-15",
+  "cat": "swearing",
+  "level": "B2",
+  "strength": "strong",
+  "text": "capullo",
+  "en": "dickhead / prick",
+  "say": "kah-POO-yoh",
+  "register": "informal",
+  "ex": {
+   "text": "El capullo de mi vecino ha vuelto a aparcar en mi sitio.",
+   "en": "My dickhead of a neighbour has parked in my space again."
+  },
+  "note": "Spain. Literally a flower bud, or the head of the penis. Good friends say it jokingly.",
+  "softer": "idiota"
+ },
+ {
+  "id": "es-p-swear2-16",
+  "cat": "swearing",
+  "level": "C1",
+  "strength": "strong",
+  "text": "tocapelotas",
+  "en": "pain in the arse",
+  "say": "toh-kah-peh-LOH-tahs",
+  "register": "informal",
+  "ex": {
+   "text": "No seas tocapelotas y déjame trabajar.",
+   "en": "Don't be a pain in the arse and let me work."
+  },
+  "note": "Spain. Literally \"ball-toucher\": someone who annoys people on purpose. The same form for men and women.",
+  "softer": "pesado"
+ },
+ {
+  "id": "es-p-swear2-17",
+  "cat": "swearing",
+  "level": "B2",
+  "strength": "strong",
+  "text": "Está cabrón",
+  "en": "It's fucking tough",
+  "say": "ehs-TAH kah-BROHN",
+  "register": "informal",
+  "ex": {
+   "text": "Está cabrón encontrar departamento en esta ciudad.",
+   "en": "It's fucking tough to find a flat in this city."
+  },
+  "note": "Mexico. Usually \"very difficult\", but it can also mean \"amazing\". Friends only.",
+  "softer": "Está difícil"
+ },
+ {
+  "id": "es-p-swear2-18",
+  "cat": "swearing",
+  "level": "B2",
+  "strength": "strong",
+  "text": "Me vale madre",
+  "en": "I don't give a shit",
+  "say": "meh BAH-leh MAH-dreh",
+  "register": "informal",
+  "ex": {
+   "text": "Me vale madre si se enoja.",
+   "en": "I don't give a shit if he gets angry."
+  },
+  "note": "Mexico. You will also hear \"me vale madres\". \"Me vale\" on its own is a bit softer.",
+  "softer": "Me da igual"
+ },
+ {
+  "id": "es-p-swear2-19",
+  "cat": "swearing",
+  "level": "C1",
+  "strength": "strong",
+  "text": "¡Qué poca madre!",
+  "en": "That's fucking low!",
+  "say": "keh POH-kah MAH-dreh",
+  "register": "informal",
+  "ex": {
+   "text": "Se fue con mi dinero. ¡Qué poca madre!",
+   "en": "He went off with my money. That's fucking low!"
+  },
+  "note": "Mexico. Said when someone behaves without any shame. Do not confuse it with \"¡qué padre!\", which means \"how cool!\".",
+  "softer": "¡Qué poca vergüenza!"
+ },
+ {
+  "id": "es-p-swear2-20",
+  "cat": "swearing",
+  "level": "B2",
+  "strength": "strong",
+  "text": "pelotudo",
+  "en": "fucking idiot",
+  "say": "peh-loh-TOO-doh",
+  "register": "informal",
+  "ex": {
+   "text": "Soy un pelotudo, dejé las llaves adentro.",
+   "en": "I'm a fucking idiot, I left the keys inside."
+  },
+  "note": "Argentina and Uruguay. Harsher than \"boludo\" and much less friendly.",
+  "softer": "tonto"
+ },
+ {
+  "id": "es-p-swear2-21",
+  "cat": "swearing",
+  "level": "B2",
+  "strength": "strong",
+  "text": "weón",
+  "en": "mate / dumbass",
+  "say": "weh-OHN",
+  "register": "informal",
+  "ex": {
+   "text": "Oye, weón, ¿vamos a la playa?",
+   "en": "Hey, mate, shall we go to the beach?"
+  },
+  "note": "Chile. Informal spelling of \"huevón\". Constant between friends, an insult to anyone else.",
+  "softer": "amigo"
+ },
+ {
+  "id": "es-p-swear2-22",
+  "cat": "swearing",
+  "level": "B2",
+  "strength": "strong",
+  "text": "¡Chucha!",
+  "en": "Shit! / Fuck!",
+  "say": "CHOO-chah",
+  "register": "informal",
+  "ex": {
+   "text": "¡Chucha, se me quedó el celular en el taxi!",
+   "en": "Shit, I left my phone in the taxi!"
+  },
+  "note": "Chile, and also heard in Peru and Ecuador. In origin a crude word for the female genitals.",
+  "softer": "¡Chuta!"
+ },
+ {
+  "id": "es-p-swear2-23",
+  "cat": "swearing",
+  "level": "B2",
+  "strength": "very strong",
+  "text": "¡Me cago en la puta!",
+  "en": "Fucking hell!",
+  "say": "meh KAH-goh ehn lah POO-tah",
+  "register": "informal",
+  "ex": {
+   "text": "¡Me cago en la puta, se ha borrado todo!",
+   "en": "Fucking hell, everything has been deleted!"
+  },
+  "note": "Spain. Shouted at a situation, not at a person. Very vulgar.",
+  "softer": "¡Maldita sea!"
+ },
+ {
+  "id": "es-p-swear2-24",
+  "cat": "swearing",
+  "level": "B2",
+  "strength": "very strong",
+  "text": "¡Que te follen!",
+  "en": "Fuck you!",
+  "say": "keh teh FOH-yehn",
+  "register": "informal",
+  "ex": {
+   "text": "¿Me has mentido otra vez? ¡Que te follen!",
+   "en": "You lied to me again? Fuck you!"
+  },
+  "note": "Spain. The full-strength relative of \"que te den\". Only for real anger.",
+  "softer": "¡Déjame en paz!"
+ },
+ {
+  "id": "es-p-swear2-25",
+  "cat": "swearing",
+  "level": "C1",
+  "strength": "very strong",
+  "text": "¡Chinga tu madre!",
+  "en": "Fuck you! / Go fuck yourself!",
+  "say": "CHEEN-gah too MAH-dreh",
+  "register": "informal",
+  "ex": {
+   "text": "El conductor le gritó: «¡Chinga tu madre!».",
+   "en": "The driver shouted at him: \"Fuck you!\""
+  },
+  "note": "Mexico. Literally \"fuck your mother\", and one of the worst things you can say there. Recognise it, do not use it.",
+  "softer": "¡Déjame en paz!"
+ },
+ {
+  "id": "es-p-swear2-26",
+  "cat": "swearing",
+  "level": "C1",
+  "strength": "very strong",
+  "text": "malparido",
+  "en": "bastard / son of a bitch",
+  "say": "mahl-pah-REE-doh",
+  "register": "informal",
+  "ex": {
+   "text": "Ese malparido me estafó.",
+   "en": "That son of a bitch conned me."
+  },
+  "note": "Colombia. Literally \"badly born\". A serious insult that can start a fight.",
+  "softer": "sinvergüenza"
+ }
+]

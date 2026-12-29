@@ -1,0 +1,512 @@
+[
+ {
+  "id": "es-p-slang-01",
+  "cat": "slang",
+  "level": "A2",
+  "region": "Spain",
+  "text": "¿Qué pasa, tío?",
+  "en": "What's up, mate?",
+  "say": "keh PAH-sah TEE-oh",
+  "register": "informal",
+  "ex": {
+   "text": "¿Qué pasa, tío? ¿Cómo va todo?",
+   "en": "What's up, mate? How's it all going?"
+  },
+  "note": "Between friends, mostly young and middle-aged people. To a woman, \"tía\"."
+ },
+ {
+  "id": "es-p-slang-02",
+  "cat": "slang",
+  "level": "A2",
+  "region": "Spain",
+  "text": "¡Venga, hasta luego!",
+  "en": "Right, see you!",
+  "say": "BEHN-gah AHS-tah LWEH-goh",
+  "register": "informal",
+  "ex": {
+   "text": "Me voy ya. ¡Venga, hasta luego!",
+   "en": "I'm off now. Right, see you!"
+  },
+  "note": "\"Venga\" is how people in Spain wind up a chat or a phone call. All ages."
+ },
+ {
+  "id": "es-p-slang-03",
+  "cat": "slang",
+  "level": "A2",
+  "region": "Spain",
+  "text": "Me mola",
+  "en": "I like it / I think it's cool",
+  "say": "meh MOH-lah",
+  "register": "informal",
+  "ex": {
+   "text": "Me mola tu chaqueta.",
+   "en": "I like your jacket."
+  },
+  "note": "Works like \"me gusta\": me mola el plan, me molan tus zapatos. Casual, all but the oldest speakers."
+ },
+ {
+  "id": "es-p-slang-04",
+  "cat": "slang",
+  "level": "A2",
+  "region": "Spain",
+  "text": "¿Tomamos unas cañas?",
+  "en": "Shall we grab a few beers?",
+  "say": "toh-MAH-mohs OO-nahs KAH-nyahs",
+  "register": "informal",
+  "ex": {
+   "text": "Hace sol. ¿Tomamos unas cañas?",
+   "en": "It's sunny. Shall we grab a few beers?"
+  },
+  "note": "A \"caña\" is a small draught beer. Everyone says this, and nobody minds if you order something else."
+ },
+ {
+  "id": "es-p-slang-05",
+  "cat": "slang",
+  "level": "A2",
+  "region": "Spain",
+  "text": "¿Picamos algo?",
+  "en": "Shall we have a bite to eat?",
+  "say": "pee-KAH-mohs AHL-goh",
+  "register": "informal",
+  "ex": {
+   "text": "Tengo hambre. ¿Picamos algo aquí?",
+   "en": "I'm hungry. Shall we have a bite to eat here?"
+  },
+  "note": "For sharing small plates instead of sitting down to a full meal. Fine with anyone you know."
+ },
+ {
+  "id": "es-p-slang-06",
+  "cat": "slang",
+  "level": "A2",
+  "region": "Spain",
+  "text": "¡Eres un crack!",
+  "en": "You're a star!",
+  "say": "EH-rehs oon KRAHK",
+  "register": "informal",
+  "ex": {
+   "text": "¿Ya lo has arreglado? ¡Eres un crack!",
+   "en": "You've fixed it already? You're a star!"
+  },
+  "note": "Praise for someone who is very good at something. Also common in Latin America."
+ },
+ {
+  "id": "es-p-slang-07",
+  "cat": "slang",
+  "level": "B1",
+  "region": "Spain",
+  "text": "¡Qué pasada!",
+  "en": "That's amazing!",
+  "say": "keh pah-SAH-dah",
+  "register": "informal",
+  "ex": {
+   "text": "¡Qué pasada de vistas!",
+   "en": "What amazing views!"
+  },
+  "note": "For anything impressive. Friendly and safe with people of any age."
+ },
+ {
+  "id": "es-p-slang-08",
+  "cat": "slang",
+  "level": "B1",
+  "region": "Spain",
+  "text": "¡Qué fuerte!",
+  "en": "No way! / That's crazy!",
+  "say": "keh FWEHR-teh",
+  "register": "informal",
+  "ex": {
+   "text": "¿Se casan? ¡Qué fuerte!",
+   "en": "They're getting married? No way!"
+  },
+  "note": "The standard reaction to gossip or shocking news, good or bad."
+ },
+ {
+  "id": "es-p-slang-09",
+  "cat": "slang",
+  "level": "B1",
+  "region": "Spain",
+  "text": "¡Toma ya!",
+  "en": "Get in! / Take that!",
+  "say": "TOH-mah YAH",
+  "register": "informal",
+  "ex": {
+   "text": "¡Toma ya, he aprobado!",
+   "en": "Get in, I've passed!"
+  },
+  "note": "You say it to celebrate a goal, a win or a good surprise."
+ },
+ {
+  "id": "es-p-slang-10",
+  "cat": "slang",
+  "level": "B1",
+  "region": "Spain",
+  "text": "Estoy sin blanca",
+  "en": "I'm skint",
+  "say": "ehs-TOY seen BLAHN-kah",
+  "register": "informal",
+  "ex": {
+   "text": "No puedo salir, estoy sin blanca hasta el viernes.",
+   "en": "I can't go out, I'm skint until Friday."
+  },
+  "note": "A \"blanca\" was an old coin. Used by adults of all ages."
+ },
+ {
+  "id": "es-p-slang-11",
+  "cat": "slang",
+  "level": "B1",
+  "region": "Spain",
+  "text": "Cuesta un pastón",
+  "en": "It costs a fortune",
+  "say": "KWEHS-tah oon pahs-TOHN",
+  "register": "informal",
+  "ex": {
+   "text": "El hotel es precioso, pero cuesta un pastón.",
+   "en": "The hotel is lovely, but it costs a fortune."
+  },
+  "note": "From \"pasta\", slang for money. Casual but not rude."
+ },
+ {
+  "id": "es-p-slang-12",
+  "cat": "slang",
+  "level": "B1",
+  "region": "Spain",
+  "text": "Estoy de resaca",
+  "en": "I'm hungover",
+  "say": "ehs-TOY deh rreh-SAH-kah",
+  "register": "informal",
+  "ex": {
+   "text": "Hoy no hago nada, estoy de resaca.",
+   "en": "I'm not doing anything today, I'm hungover."
+  },
+  "note": "\"Tengo resaca\" is just as common. \"Resaca\" is widely understood, but some countries have their own word for it."
+ },
+ {
+  "id": "es-p-slang-13",
+  "cat": "slang",
+  "level": "B1",
+  "region": "Spain",
+  "text": "Estoy reventado",
+  "en": "I'm shattered",
+  "say": "ehs-TOY rreh-behn-TAH-doh",
+  "register": "informal",
+  "ex": {
+   "text": "He trabajado doce horas. Estoy reventado.",
+   "en": "I've worked twelve hours. I'm shattered."
+  },
+  "note": "Literally \"burst\". A woman says \"reventada\"."
+ },
+ {
+  "id": "es-p-slang-14",
+  "cat": "slang",
+  "level": "B1",
+  "region": "Spain",
+  "text": "Está petado",
+  "en": "It's packed",
+  "say": "ehs-TAH peh-TAH-doh",
+  "register": "informal",
+  "ex": {
+   "text": "No entramos, el bar está petado.",
+   "en": "We're not going in, the bar is packed."
+  },
+  "note": "About bars, trains and concerts. Mostly younger speakers."
+ },
+ {
+  "id": "es-p-slang-15",
+  "cat": "slang",
+  "level": "B2",
+  "region": "Spain",
+  "text": "Me piro",
+  "en": "I'm off",
+  "say": "meh PEE-roh",
+  "register": "informal",
+  "ex": {
+   "text": "Es tarde, me piro a casa.",
+   "en": "It's late, I'm off home."
+  },
+  "note": "From \"pirarse\". Only with friends; to anyone else, say \"me voy\"."
+ },
+ {
+  "id": "es-p-slang-16",
+  "cat": "slang",
+  "level": "B2",
+  "region": "Spain",
+  "text": "No te rayes",
+  "en": "Don't overthink it",
+  "say": "noh teh RRAH-yehs",
+  "register": "informal",
+  "ex": {
+   "text": "No te rayes, seguro que te llama mañana.",
+   "en": "Don't overthink it, I'm sure he'll call you tomorrow."
+  },
+  "note": "From \"rayarse\", to go round and round about something. Mostly younger speakers."
+ },
+ {
+  "id": "es-p-slang-17",
+  "cat": "slang",
+  "level": "B2",
+  "region": "Spain",
+  "text": "Se te va la olla",
+  "en": "You're losing it",
+  "say": "seh teh BAH lah OH-yah",
+  "register": "informal",
+  "ex": {
+   "text": "¿Mil euros por un móvil? Se te va la olla.",
+   "en": "A thousand euros for a phone? You're losing it."
+  },
+  "note": "Literally \"your pot is going\". Joking between friends, rude to a stranger."
+ },
+ {
+  "id": "es-p-slang-18",
+  "cat": "slang",
+  "level": "B2",
+  "region": "Spain",
+  "text": "en plan",
+  "en": "like / as in",
+  "say": "ehn PLAHN",
+  "register": "informal",
+  "ex": {
+   "text": "Me miró en plan: «¿Y este quién es?».",
+   "en": "He looked at me like, \"And who's this?\""
+  },
+  "note": "A filler for reporting what someone said or did. Young people use it constantly, and older people complain about it."
+ },
+ {
+  "id": "es-p-slang-19",
+  "cat": "slang",
+  "level": "A2",
+  "region": "all Spanish-speaking countries",
+  "text": "xq",
+  "en": "because / why (in texts)",
+  "say": "POHR-keh",
+  "register": "informal",
+  "ex": {
+   "text": "No voy xq estoy cansado.",
+   "en": "I'm not coming because I'm tired."
+  },
+  "note": "A texting short form of \"porque\" and \"por qué\"; \"x\" stands for \"por\". Read it aloud as the full word. Never in formal writing."
+ },
+ {
+  "id": "es-p-slang-20",
+  "cat": "slang",
+  "level": "A2",
+  "region": "all Spanish-speaking countries",
+  "text": "tqm",
+  "en": "love you lots (in texts)",
+  "say": "teh KYEH-roh MOO-choh",
+  "register": "informal",
+  "ex": {
+   "text": "Gracias por todo, tqm.",
+   "en": "Thanks for everything, love you lots."
+  },
+  "note": "Short for \"te quiero mucho\". For friends and family as well as partners. Read it aloud as the full phrase."
+ },
+ {
+  "id": "es-p-slang-21",
+  "cat": "slang",
+  "level": "A2",
+  "region": "Mexico",
+  "text": "ntp",
+  "en": "don't worry (in texts)",
+  "say": "noh teh preh-oh-KOO-pehs",
+  "register": "informal",
+  "ex": {
+   "text": "Ntp, llego en diez minutos.",
+   "en": "Don't worry, I'll be there in ten minutes."
+  },
+  "note": "Short for \"no te preocupes\". Common in Mexican chats. Read it aloud as the full phrase."
+ },
+ {
+  "id": "es-p-slang-22",
+  "cat": "slang",
+  "level": "A2",
+  "region": "Mexico",
+  "text": "¡Órale!",
+  "en": "OK! / Wow!",
+  "say": "OH-rah-leh",
+  "register": "informal",
+  "ex": {
+   "text": "—¿Nos vemos a las ocho? —¡Órale!",
+   "en": "\"Shall we meet at eight?\" \"OK!\""
+  },
+  "note": "Used to agree, to hurry someone up or to show surprise. All ages, friendly."
+ },
+ {
+  "id": "es-p-slang-23",
+  "cat": "slang",
+  "level": "A2",
+  "region": "Mexico",
+  "text": "¡Qué padre!",
+  "en": "How cool!",
+  "say": "keh PAH-dreh",
+  "register": "informal",
+  "ex": {
+   "text": "¡Qué padre está tu coche nuevo!",
+   "en": "Your new car is so cool!"
+  },
+  "note": "Literally \"how father\". Clean and used by everyone."
+ },
+ {
+  "id": "es-p-slang-24",
+  "cat": "slang",
+  "level": "B1",
+  "region": "Mexico",
+  "text": "¡No manches!",
+  "en": "No way! / You're kidding!",
+  "say": "noh MAHN-chehs",
+  "register": "informal",
+  "ex": {
+   "text": "¡No manches! ¿Ya son las doce?",
+   "en": "No way! Is it twelve already?"
+  },
+  "note": "The clean version of \"¡no mames!\". Fine with friends and family."
+ },
+ {
+  "id": "es-p-slang-25",
+  "cat": "slang",
+  "level": "A2",
+  "region": "Mexico",
+  "text": "Vamos por unas chelas",
+  "en": "Let's go for some beers",
+  "say": "BAH-mohs pohr OO-nahs CHEH-lahs",
+  "register": "informal",
+  "ex": {
+   "text": "Ya es viernes, vamos por unas chelas.",
+   "en": "It's Friday at last, let's go for some beers."
+  },
+  "note": "\"Chela\" is slang for beer in Mexico and also in Peru and Chile. Between friends."
+ },
+ {
+  "id": "es-p-slang-26",
+  "cat": "slang",
+  "level": "B1",
+  "region": "Mexico",
+  "text": "Ando crudo",
+  "en": "I'm hungover",
+  "say": "AHN-doh KROO-doh",
+  "register": "informal",
+  "ex": {
+   "text": "Ando crudo, necesito unos chilaquiles.",
+   "en": "I'm hungover, I need some chilaquiles."
+  },
+  "note": "Literally \"I'm going around raw\". A woman says \"cruda\". The hangover itself is \"la cruda\"."
+ },
+ {
+  "id": "es-p-slang-27",
+  "cat": "slang",
+  "level": "A2",
+  "region": "Colombia",
+  "text": "¿Qué más?",
+  "en": "How's it going?",
+  "say": "keh MAHS",
+  "register": "informal",
+  "ex": {
+   "text": "Hola, Juan, ¿qué más? ¿Bien o qué?",
+   "en": "Hi Juan, how's it going? All good?"
+  },
+  "note": "It looks like \"what else?\", but in Colombia it is a normal hello. Answer \"Bien, ¿y tú?\"."
+ },
+ {
+  "id": "es-p-slang-28",
+  "cat": "slang",
+  "level": "B1",
+  "region": "Colombia",
+  "text": "Tengo guayabo",
+  "en": "I've got a hangover",
+  "say": "TEHN-goh gwah-YAH-boh",
+  "register": "informal",
+  "ex": {
+   "text": "Tengo un guayabo terrible, no hables tan duro.",
+   "en": "I've got a terrible hangover, don't talk so loudly."
+  },
+  "note": "\"Guayabo\" is literally a guava tree. You will also hear \"estoy enguayabado\"."
+ },
+ {
+  "id": "es-p-slang-29",
+  "cat": "slang",
+  "level": "A2",
+  "region": "Argentina",
+  "text": "¿Cómo andás?",
+  "en": "How are you doing?",
+  "say": "KOH-moh ahn-DAHS",
+  "register": "informal",
+  "ex": {
+   "text": "Che, ¿cómo andás? ¡Tanto tiempo!",
+   "en": "Hey, how are you doing? It's been ages!"
+  },
+  "note": "Also Uruguay. \"Andás\" is the \"vos\" form; elsewhere people say \"¿cómo andas?\"."
+ },
+ {
+  "id": "es-p-slang-30",
+  "cat": "slang",
+  "level": "A2",
+  "region": "Argentina",
+  "text": "¡Dale!",
+  "en": "OK! / Sure!",
+  "say": "DAH-leh",
+  "register": "informal",
+  "ex": {
+   "text": "—¿Comemos una pizza? —¡Dale!",
+   "en": "\"Shall we have a pizza?\" \"Sure!\""
+  },
+  "note": "The everyday way to agree to a plan in Argentina and Uruguay. All ages."
+ },
+ {
+  "id": "es-p-slang-31",
+  "cat": "slang",
+  "level": "B1",
+  "region": "Argentina",
+  "text": "¡Qué copado!",
+  "en": "How cool!",
+  "say": "keh koh-PAH-doh",
+  "register": "informal",
+  "ex": {
+   "text": "¡Qué copado este lugar!",
+   "en": "This place is so cool!"
+  },
+  "note": "Also used for people: \"es muy copada\" means she is really nice."
+ },
+ {
+  "id": "es-p-slang-32",
+  "cat": "slang",
+  "level": "B2",
+  "region": "Argentina",
+  "text": "No tengo un mango",
+  "en": "I haven't got a penny",
+  "say": "noh TEHN-goh oon MAHN-goh",
+  "register": "informal",
+  "ex": {
+   "text": "Este mes no salgo, no tengo un mango.",
+   "en": "I'm not going out this month, I haven't got a penny."
+  },
+  "note": "\"Mango\" is slang for a peso, not the fruit here. Also Uruguay."
+ },
+ {
+  "id": "es-p-slang-33",
+  "cat": "slang",
+  "level": "B1",
+  "region": "Chile",
+  "text": "¡Qué bacán!",
+  "en": "How cool!",
+  "say": "keh bah-KAHN",
+  "register": "informal",
+  "ex": {
+   "text": "¡Qué bacán que hayas venido!",
+   "en": "It's so cool that you came!"
+  },
+  "note": "Also common in Peru. Friendly and clean."
+ },
+ {
+  "id": "es-p-slang-34",
+  "cat": "slang",
+  "level": "B2",
+  "region": "Chile",
+  "text": "¿Cachai?",
+  "en": "You know? / Get it?",
+  "say": "kah-CHAHY",
+  "register": "informal",
+  "ex": {
+   "text": "Hay que apretar los dos botones a la vez, ¿cachai?",
+   "en": "You have to press both buttons at once, get it?"
+  },
+  "note": "From \"cachar\", to understand. Chileans add it to the end of sentences all the time, with friends."
+ }
+]

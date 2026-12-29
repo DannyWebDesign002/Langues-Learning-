@@ -1,0 +1,1165 @@
+[
+ {
+  "id": "it-g-b1-imperfetto",
+  "level": "B1",
+  "order": 1,
+  "area": "past",
+  "title": "Passato prossimo or imperfetto?",
+  "summary": "You'll be able to tell stories, setting the scene and saying what happened.",
+  "sections": [
+   {
+    "heading": "Forming the imperfetto",
+    "body": "This tense is very regular. Drop only the final **-re** and add the same endings to every verb. The main exception is **essere**.",
+    "table": {
+     "head": [
+      "",
+      "parlare",
+      "prendere",
+      "dormire",
+      "essere"
+     ],
+     "rows": [
+      [
+       "io",
+       "parlavo",
+       "prendevo",
+       "dormivo",
+       "ero"
+      ],
+      [
+       "tu",
+       "parlavi",
+       "prendevi",
+       "dormivi",
+       "eri"
+      ],
+      [
+       "lui / lei / Lei",
+       "parlava",
+       "prendeva",
+       "dormiva",
+       "era"
+      ],
+      [
+       "noi",
+       "parlavamo",
+       "prendevamo",
+       "dormivamo",
+       "eravamo"
+      ],
+      [
+       "voi",
+       "parlavate",
+       "prendevate",
+       "dormivate",
+       "eravate"
+      ],
+      [
+       "loro",
+       "parlavano",
+       "prendevano",
+       "dormivano",
+       "erano"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Three verbs with a longer stem",
+    "body": "*Fare, dire* and *bere* use an older, longer stem, but the endings are the same.",
+    "table": {
+     "head": [
+      "",
+      "fare",
+      "dire",
+      "bere"
+     ],
+     "rows": [
+      [
+       "io",
+       "facevo",
+       "dicevo",
+       "bevevo"
+      ],
+      [
+       "tu",
+       "facevi",
+       "dicevi",
+       "bevevi"
+      ],
+      [
+       "lui / lei / Lei",
+       "faceva",
+       "diceva",
+       "beveva"
+      ],
+      [
+       "noi",
+       "facevamo",
+       "dicevamo",
+       "bevevamo"
+      ],
+      [
+       "voi",
+       "facevate",
+       "dicevate",
+       "bevevate"
+      ],
+      [
+       "loro",
+       "facevano",
+       "dicevano",
+       "bevevano"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Which one do I need?",
+    "body": "Think of a film. The **imperfetto** is the background: what things were like, what was going on, what used to happen. The **passato prossimo** is the action: things that happened and finished.",
+    "table": {
+     "head": [
+      "Imperfetto",
+      "Passato prossimo"
+     ],
+     "rows": [
+      [
+       "habits: Da bambino giocavo a calcio.",
+       "single events: Ieri ho giocato a calcio."
+      ],
+      [
+       "descriptions: Era una bella giornata.",
+       "a finished period: Ho vissuto a Roma per tre anni."
+      ],
+      [
+       "in progress: Dormivo...",
+       "what interrupted it: ...quando hai chiamato."
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Verbs that change meaning",
+    "body": "**Sapevo** means 'I knew', but **ho saputo** means 'I found out'. **Conoscevo** means 'I knew (a person)', but **ho conosciuto** means 'I met (for the first time)'."
+   }
+  ],
+  "examples": [
+   {
+    "text": "Da bambina andavo al mare ogni estate.",
+    "en": "As a little girl I used to go to the seaside every summer."
+   },
+   {
+    "text": "Mentre cucinavo, è arrivato Paolo.",
+    "en": "While I was cooking, Paolo arrived."
+   },
+   {
+    "text": "Faceva freddo e non c'era nessuno in giro.",
+    "en": "It was cold and there was nobody around."
+   },
+   {
+    "text": "Ho vissuto a Londra per cinque anni.",
+    "en": "I lived in London for five years."
+   },
+   {
+    "text": "Ho conosciuto mia moglie all'università.",
+    "en": "I met my wife at university."
+   },
+   {
+    "text": "Non lo sapevo!",
+    "en": "I didn't know that!"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Da piccolo sono andato sempre dai nonni la domenica.",
+    "right": "Da piccolo andavo sempre dai nonni la domenica.",
+    "why": "A repeated habit in the past needs the imperfetto."
+   },
+   {
+    "wrong": "Vivevo a Roma per tre anni.",
+    "right": "Ho vissuto a Roma per tre anni.",
+    "why": "With a finished length of time (per tre anni), use the passato prossimo."
+   },
+   {
+    "wrong": "Mentre ho mangiato, è suonato il telefono.",
+    "right": "Mentre mangiavo, è suonato il telefono.",
+    "why": "An action in progress after mentre takes the imperfetto."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "Complete: 'Quando ero piccolo, ___ sempre dai nonni la domenica.' (I always used to go)",
+    "options": [
+     "andavo",
+     "sono andato",
+     "andrò"
+    ],
+    "answer": "andavo",
+    "explain": "Sempre and la domenica show a repeated habit, so you need the imperfetto. Sono andato would be one single trip."
+   },
+   {
+    "type": "fill",
+    "prompt": "Mentre ___, ho sentito un rumore strano.",
+    "en": "While I was sleeping, I heard a strange noise.",
+    "answers": [
+     "dormivo"
+    ],
+    "hint": "dormire",
+    "explain": "Sleeping was in progress, so it takes the imperfetto. The noise is the event that happened, so it takes the passato prossimo."
+   },
+   {
+    "type": "translate_to",
+    "prompt": "I met Marco in Rome. (for the first time)",
+    "answers": [
+     "Ho conosciuto Marco a Roma",
+     "Io ho conosciuto Marco a Roma",
+     "A Roma ho conosciuto Marco"
+    ],
+    "explain": "Conoscere in the passato prossimo means to meet for the first time. Ho incontrato usually means you ran into someone."
+   },
+   {
+    "type": "translate_from",
+    "prompt": "Ero stanca e volevo andare a casa.",
+    "answers": [
+     "I was tired and I wanted to go home",
+     "I was tired and wanted to go home"
+    ],
+    "explain": "Both verbs describe a state or feeling in the past, so they are in the imperfetto. The -a in stanca shows that a woman is speaking."
+   },
+   {
+    "type": "build",
+    "en": "When you called, I was having a shower.",
+    "answer": "Quando hai chiamato, facevo la doccia",
+    "alts": [
+     "Facevo la doccia quando hai chiamato"
+    ],
+    "distractors": [
+     "chiamavi",
+     "ho"
+    ],
+    "explain": "The shower was the background, so it is facevo. The call is the single event that interrupted it, so it is hai chiamato."
+   },
+   {
+    "type": "choice",
+    "prompt": "Complete: 'Ieri ___ che Lucia aspetta un bambino.' (Yesterday I found out that Lucia is having a baby.)",
+    "options": [
+     "sapevo",
+     "conoscevo",
+     "ho saputo",
+     "ho conosciuto"
+    ],
+    "answer": "ho saputo",
+    "explain": "Ho saputo means 'I found out'. Sapevo would mean that you already knew."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "choice",
+    "prompt": "Complete: 'I miei nonni ___ una casa in campagna.' (My grandparents used to have a house in the country.)",
+    "options": [
+     "avevano",
+     "avevamo",
+     "averono"
+    ],
+    "answer": "avevano",
+    "explain": "The loro ending in the imperfetto is -vano. Avevamo means 'we had'."
+   },
+   {
+    "type": "fill",
+    "prompt": "Ieri ___ una bella giornata, così siamo andati al parco.",
+    "en": "Yesterday was a lovely day, so we went to the park.",
+    "answers": [
+     "era"
+    ],
+    "hint": "essere, imperfetto",
+    "explain": "This describes the background, so use the imperfetto of essere: era."
+   },
+   {
+    "type": "translate_to",
+    "prompt": "I lived in Milan for two years. (it's finished)",
+    "answers": [
+     "Ho vissuto a Milano per due anni",
+     "Ho abitato a Milano per due anni",
+     "Ho vissuto due anni a Milano",
+     "Ho abitato due anni a Milano",
+     "Ho vissuto a Milano due anni",
+     "Per due anni ho vissuto a Milano"
+    ],
+    "explain": "A finished period with a clear length takes the passato prossimo. Vivevo a Milano would only set the scene."
+   },
+   {
+    "type": "build",
+    "en": "What were you doing yesterday at eight?",
+    "answer": "Che cosa facevi ieri alle otto?",
+    "alts": [
+     "Ieri alle otto che cosa facevi?"
+    ],
+    "distractors": [
+     "hai",
+     "fatto"
+    ],
+    "explain": "You are asking about an action in progress at a certain moment, so you need the imperfetto facevi."
+   },
+   {
+    "type": "translate_from",
+    "prompt": "Da bambino mi piaceva disegnare.",
+    "answers": [
+     "As a child I liked drawing",
+     "As a child I used to like drawing",
+     "As a child I liked to draw",
+     "When I was a child I liked drawing",
+     "When I was little I liked drawing",
+     "As a boy I liked drawing"
+    ],
+    "explain": "Mi piaceva is the imperfetto of mi piace. Da bambino means 'when I was a child'."
+   }
+  ]
+ },
+ {
+  "id": "it-g-b1-connectors",
+  "level": "B1",
+  "order": 2,
+  "area": "connectors",
+  "title": "Connecting words: because, so, although, but",
+  "summary": "You'll be able to explain reasons and results and link your ideas into longer sentences.",
+  "sections": [
+   {
+    "heading": "Giving a reason",
+    "body": "**Perché** goes in the middle: *Resto a casa perché piove*. To put the reason **first**, use **siccome** or **dato che**: *Siccome piove, resto a casa*. Before a noun, use **a causa di** (because of): *a causa del traffico*."
+   },
+   {
+    "heading": "Giving a result",
+    "body": "**Quindi** is the everyday word for 'so'. **Perciò** and **per questo** mean 'therefore, that's why'. **Così** is common in stories: *Era tardi, così ho preso un taxi*."
+   },
+   {
+    "heading": "Showing contrast",
+    "body": "**Ma** and **però** both mean 'but'. *Però* is a little stronger and can move: *È caro, però è buono* or *È caro. È buono, però*. **Tuttavia** (however) is more formal. **Anche se** means 'although' or 'even if' and takes the normal verb forms when you state a fact.",
+    "table": {
+     "head": [
+      "Connector",
+      "Meaning",
+      "Use"
+     ],
+     "rows": [
+      [
+       "perché",
+       "because",
+       "reason, second position"
+      ],
+      [
+       "siccome / dato che",
+       "since, as",
+       "reason, first position"
+      ],
+      [
+       "quindi / perciò",
+       "so, therefore",
+       "result"
+      ],
+      [
+       "anche se",
+       "although, even if",
+       "contrast"
+      ],
+      [
+       "però / ma",
+       "but",
+       "contrast"
+      ],
+      [
+       "tuttavia",
+       "however",
+       "contrast, formal"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Perché: why and because",
+    "body": "The same word asks and answers: *Perché ridi? Perché sei buffo!* (Why are you laughing? Because you're funny!) The accent leans the other way from *è*: write **perché**, with é."
+   }
+  ],
+  "examples": [
+   {
+    "text": "Non vengo perché devo lavorare.",
+    "en": "I'm not coming because I have to work."
+   },
+   {
+    "text": "Siccome era tardi, abbiamo preso un taxi.",
+    "en": "Since it was late, we took a taxi."
+   },
+   {
+    "text": "Ho perso il treno, quindi arrivo più tardi.",
+    "en": "I missed the train, so I'll arrive later."
+   },
+   {
+    "text": "Anche se piove, usciamo lo stesso.",
+    "en": "Even though it's raining, we're going out anyway."
+   },
+   {
+    "text": "L'appartamento è piccolo, però è luminoso.",
+    "en": "The flat is small, but it's bright."
+   },
+   {
+    "text": "Il progetto è interessante; tuttavia, costa troppo.",
+    "en": "The project is interesting; however, it costs too much."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Perché ero stanco, sono andato a letto.",
+    "right": "Siccome ero stanco, sono andato a letto.",
+    "why": "When the reason comes first, use siccome or dato che instead of perché."
+   },
+   {
+    "wrong": "Siamo in ritardo perché il traffico.",
+    "right": "Siamo in ritardo a causa del traffico.",
+    "why": "Perché needs a verb after it. Before a noun, use a causa di."
+   },
+   {
+    "wrong": "Siccome piove, quindi resto a casa.",
+    "right": "Siccome piove, resto a casa.",
+    "why": "Siccome already shows the link, so don't add quindi."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "Complete: '___ non avevo fame, non ho cenato.' (Since I wasn't hungry, I didn't have dinner.)",
+    "options": [
+     "Quindi",
+     "Siccome",
+     "Però"
+    ],
+    "answer": "Siccome",
+    "explain": "Siccome introduces a reason at the start of the sentence. Quindi introduces a result."
+   },
+   {
+    "type": "fill",
+    "prompt": "Siamo arrivati tardi a causa ___ traffico.",
+    "en": "We arrived late because of the traffic.",
+    "answers": [
+     "del"
+    ],
+    "hint": "di + il",
+    "explain": "A causa di is followed by a noun. Di joins with il to make del."
+   },
+   {
+    "type": "translate_to",
+    "prompt": "I'm tired, so I'm staying at home.",
+    "answers": [
+     "Sono stanco, quindi resto a casa",
+     "Sono stanca, quindi resto a casa",
+     "Sono stanco, quindi rimango a casa",
+     "Sono stanca, quindi rimango a casa",
+     "Sono stanco, perciò resto a casa",
+     "Sono stanca, perciò resto a casa"
+    ],
+    "explain": "Quindi and perciò introduce a result. Use stanca if you are a woman."
+   },
+   {
+    "type": "translate_from",
+    "prompt": "Anche se è caro, lo compro.",
+    "answers": [
+     "Even though it's expensive, I'm buying it",
+     "Although it's expensive, I'm buying it",
+     "Even though it's expensive, I'll buy it",
+     "Although it's expensive, I'll buy it",
+     "Even if it's expensive, I'll buy it",
+     "Even if it's expensive, I'm buying it"
+    ],
+    "explain": "Anche se introduces a contrast. It is two words: anche (also, even) and se (if)."
+   },
+   {
+    "type": "build",
+    "en": "I didn't call you because my phone was dead.",
+    "answer": "Non ti ho chiamato perché avevo il telefono scarico",
+    "distractors": [
+     "però",
+     "anche"
+    ],
+    "explain": "The reason comes second, so use perché. Siccome normally goes at the start of the sentence."
+   },
+   {
+    "type": "choice",
+    "prompt": "Which word fits best in a formal report for 'however'? 'I risultati sono buoni; ___, restano alcuni problemi.'",
+    "options": [
+     "perciò",
+     "siccome",
+     "dato che",
+     "tuttavia"
+    ],
+    "answer": "tuttavia",
+    "explain": "Tuttavia shows contrast in formal speech and writing. Perciò shows a result, and the other two give a reason."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "choice",
+    "prompt": "Complete: 'Ho dimenticato l'ombrello, ___ mi sono bagnato.' (so I got wet)",
+    "options": [
+     "quindi",
+     "perché",
+     "anche se",
+     "però"
+    ],
+    "answer": "quindi",
+    "explain": "Getting wet is the result of forgetting the umbrella, so you need quindi. Perché would turn it into the reason."
+   },
+   {
+    "type": "fill",
+    "prompt": "Studio l'italiano ___ mia moglie è di Bari.",
+    "en": "I'm studying Italian because my wife is from Bari.",
+    "answers": [
+     "perché",
+     "poiché",
+     "dato che",
+     "visto che"
+    ],
+    "hint": "because",
+    "explain": "Perché gives the reason in the second half of the sentence. Poiché also works but is more formal, and dato che or visto che means 'since'."
+   },
+   {
+    "type": "build",
+    "en": "Since it's sunny, let's go to the beach.",
+    "answer": "Siccome c'è il sole, andiamo in spiaggia",
+    "distractors": [
+     "però",
+     "anche"
+    ],
+    "explain": "Siccome puts the reason first. You don't need quindi in the second half."
+   },
+   {
+    "type": "translate_to",
+    "prompt": "The hotel is small, but it's very comfortable.",
+    "answers": [
+     "L'albergo è piccolo, ma è molto comodo",
+     "L'hotel è piccolo, ma è molto comodo",
+     "L'albergo è piccolo, però è molto comodo",
+     "L'hotel è piccolo, però è molto comodo",
+     "L'albergo è piccolo ma molto comodo",
+     "L'hotel è piccolo ma molto comodo"
+    ],
+    "explain": "Ma and però both mean 'but' here. Però gives slightly more weight to the contrast."
+   },
+   {
+    "type": "translate_from",
+    "prompt": "Dato che sei qui, mi dai una mano?",
+    "answers": [
+     "Since you're here, can you give me a hand?",
+     "Since you're here, will you give me a hand?",
+     "As you're here, can you give me a hand?",
+     "Since you're here, can you help me?",
+     "Seeing as you're here, can you give me a hand?",
+     "Since you are here, could you give me a hand?"
+    ],
+    "explain": "Dato che means 'since' in the sense of a reason. Dare una mano means to help."
+   }
+  ]
+ },
+ {
+  "id": "it-g-b1-conditional",
+  "level": "B1",
+  "order": 3,
+  "area": "conditional",
+  "title": "The conditional: would, could, should",
+  "summary": "You'll be able to make polite requests, give advice and talk about what you would like to do.",
+  "sections": [
+   {
+    "heading": "Regular forms",
+    "body": "Take the **future stem** and add the conditional endings. As in the future, **-are** verbs change *a* to *e*.",
+    "table": {
+     "head": [
+      "",
+      "parlare",
+      "prendere",
+      "dormire"
+     ],
+     "rows": [
+      [
+       "io",
+       "parlerei",
+       "prenderei",
+       "dormirei"
+      ],
+      [
+       "tu",
+       "parleresti",
+       "prenderesti",
+       "dormiresti"
+      ],
+      [
+       "lui / lei / Lei",
+       "parlerebbe",
+       "prenderebbe",
+       "dormirebbe"
+      ],
+      [
+       "noi",
+       "parleremmo",
+       "prenderemmo",
+       "dormiremmo"
+      ],
+      [
+       "voi",
+       "parlereste",
+       "prendereste",
+       "dormireste"
+      ],
+      [
+       "loro",
+       "parlerebbero",
+       "prenderebbero",
+       "dormirebbero"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Irregular stems",
+    "body": "The irregular stems are the same as in the future. The most useful verbs in conversation are these.",
+    "table": {
+     "head": [
+      "",
+      "essere",
+      "avere",
+      "volere",
+      "potere",
+      "dovere"
+     ],
+     "rows": [
+      [
+       "io",
+       "sarei",
+       "avrei",
+       "vorrei",
+       "potrei",
+       "dovrei"
+      ],
+      [
+       "tu",
+       "saresti",
+       "avresti",
+       "vorresti",
+       "potresti",
+       "dovresti"
+      ],
+      [
+       "lui / lei / Lei",
+       "sarebbe",
+       "avrebbe",
+       "vorrebbe",
+       "potrebbe",
+       "dovrebbe"
+      ],
+      [
+       "noi",
+       "saremmo",
+       "avremmo",
+       "vorremmo",
+       "potremmo",
+       "dovremmo"
+      ],
+      [
+       "voi",
+       "sareste",
+       "avreste",
+       "vorreste",
+       "potreste",
+       "dovreste"
+      ],
+      [
+       "loro",
+       "sarebbero",
+       "avrebbero",
+       "vorrebbero",
+       "potrebbero",
+       "dovrebbero"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "When to use it",
+    "body": "Use it for **polite requests** (*Potrebbe aiutarmi?*), **wishes** (*Vorrei viaggiare di più*), **advice** (*Dovresti riposarti*) and **ideas** (*Al posto tuo, accetterei*). *Mi piacerebbe* means 'I would like to'."
+   },
+   {
+    "heading": "Would have, should have",
+    "body": "For the past, use the conditional of *avere* or *essere* plus the participle: *Avrei preferito il pesce* (I would have preferred the fish). *Avresti dovuto dirmelo* means 'You should have told me'."
+   }
+  ],
+  "examples": [
+   {
+    "text": "Vorrei prenotare un tavolo per due.",
+    "en": "I'd like to book a table for two."
+   },
+   {
+    "text": "Potresti chiudere la finestra?",
+    "en": "Could you close the window?"
+   },
+   {
+    "text": "Dovresti parlare con lei.",
+    "en": "You should talk to her."
+   },
+   {
+    "text": "Mi piacerebbe vivere in Italia.",
+    "en": "I'd like to live in Italy."
+   },
+   {
+    "text": "Al posto tuo, non lo farei.",
+    "en": "If I were you, I wouldn't do it."
+   },
+   {
+    "text": "Sarebbe bello rivedersi.",
+    "en": "It would be nice to see each other again."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Noi parleremo volentieri con lui, ma non abbiamo tempo.",
+    "right": "Noi parleremmo volentieri con lui, ma non abbiamo tempo.",
+    "why": "One m is the future (we will talk). Two m's make the conditional (we would talk)."
+   },
+   {
+    "wrong": "Vorrei andrei a casa.",
+    "right": "Vorrei andare a casa.",
+    "why": "After vorrei, use the infinitive, not another conditional."
+   },
+   {
+    "wrong": "Mi piacerei visitare Napoli.",
+    "right": "Mi piacerebbe visitare Napoli.",
+    "why": "With piacere, the thing you like is the subject, so the verb is third person: piacerebbe."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "fill",
+    "prompt": "Buongiorno, ___ un caffè macchiato, per favore.",
+    "en": "Good morning, I'd like a caffè macchiato, please.",
+    "answers": [
+     "vorrei"
+    ],
+    "hint": "volere, conditional",
+    "explain": "Vorrei is the polite way to ask for something. Voglio ('I want') can sound rude in a shop or bar."
+   },
+   {
+    "type": "choice",
+    "prompt": "Complete: 'Sei pallido. ___ andare dal medico.' (You should go to the doctor.)",
+    "options": [
+     "Dovresti",
+     "Dovrei",
+     "Dovrai",
+     "Dovrebbe"
+    ],
+    "answer": "Dovresti",
+    "explain": "Dovresti is the tu form and gives friendly advice. Dovrai is the future: 'you will have to'."
+   },
+   {
+    "type": "translate_to",
+    "prompt": "Could you help me? (formal, to one person)",
+    "answers": [
+     "Potrebbe aiutarmi?",
+     "Mi potrebbe aiutare?",
+     "Lei potrebbe aiutarmi?",
+     "Potrebbe darmi una mano?",
+     "Mi potrebbe dare una mano?"
+    ],
+    "explain": "The formal Lei takes the third person, potrebbe. Potresti is for a friend."
+   },
+   {
+    "type": "translate_from",
+    "prompt": "Mi piacerebbe imparare a cucinare.",
+    "answers": [
+     "I would like to learn to cook",
+     "I'd like to learn to cook",
+     "I would like to learn how to cook",
+     "I'd like to learn how to cook",
+     "I'd love to learn to cook",
+     "I'd love to learn how to cook"
+    ],
+    "explain": "Mi piacerebbe is the conditional of mi piace. It talks about a wish, not about something you already like."
+   },
+   {
+    "type": "build",
+    "en": "In your place, I would accept the offer.",
+    "answer": "Al posto tuo accetterei l'offerta",
+    "alts": [
+     "Accetterei l'offerta al posto tuo"
+    ],
+    "distractors": [
+     "accetterò",
+     "accettarei"
+    ],
+    "explain": "Accettare changes a to e before the ending: accetterei. Accetterò is the future, 'I will accept'."
+   },
+   {
+    "type": "choice",
+    "prompt": "Which one means 'we would go'?",
+    "options": [
+     "andremo",
+     "andavamo",
+     "andremmo"
+    ],
+    "answer": "andremmo",
+    "explain": "The conditional has a double m: andremmo. With one m it is the future, 'we will go'."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "choice",
+    "prompt": "Complete: 'Loro ___ venire, ma non possono.' (They would like to come, but they can't.)",
+    "options": [
+     "vorrebbe",
+     "vorranno",
+     "vorremmo",
+     "vorrebbero"
+    ],
+    "answer": "vorrebbero",
+    "explain": "The loro ending in the conditional is -ebbero. Vorranno is the future, 'they will want'."
+   },
+   {
+    "type": "fill",
+    "prompt": "___ bello andare al mare domani, che ne dici?",
+    "en": "It would be nice to go to the seaside tomorrow, what do you think?",
+    "answers": [
+     "Sarebbe"
+    ],
+    "hint": "essere, conditional",
+    "explain": "Essere uses the stem sar-, and 'it' takes -ebbe. This is a natural way to suggest something."
+   },
+   {
+    "type": "translate_to",
+    "prompt": "I'd like to book a room for two nights.",
+    "answers": [
+     "Vorrei prenotare una camera per due notti",
+     "Vorrei prenotare una stanza per due notti",
+     "Mi piacerebbe prenotare una camera per due notti"
+    ],
+    "explain": "After vorrei, use the infinitive prenotare. In a hotel, 'room' is usually camera."
+   },
+   {
+    "type": "build",
+    "en": "You should have told me before!",
+    "answer": "Avresti dovuto dirmelo prima!",
+    "distractors": [
+     "dovresti",
+     "saresti"
+    ],
+    "explain": "'Should have' is the conditional of avere plus dovuto. Dirmelo is dire + me + lo, 'tell me it'."
+   },
+   {
+    "type": "translate_from",
+    "prompt": "Che cosa faresti al posto mio?",
+    "answers": [
+     "What would you do in my place?",
+     "What would you do if you were me?",
+     "What would you do in my shoes?",
+     "What would you do in my position?"
+    ],
+    "explain": "Faresti is the conditional of fare for tu. Al posto mio means 'in my place'."
+   }
+  ]
+ },
+ {
+  "id": "it-g-b1-present-subjunctive",
+  "level": "B1",
+  "order": 6,
+  "area": "subjunctive",
+  "title": "The present subjunctive",
+  "summary": "You'll be able to give opinions, express hopes and doubts, and say what you want other people to do.",
+  "sections": [
+   {
+    "heading": "What it's for",
+    "body": "The normal tense states facts: *So che Anna **è** a casa* (I know Anna is at home). The subjunctive (*congiuntivo*) shows an opinion, wish, doubt or feeling about something: *Credo che Anna **sia** a casa* (I think Anna is at home). It nearly always comes after **che**."
+   },
+   {
+    "heading": "Regular forms",
+    "body": "The *io, tu* and *lui/lei* forms are identical, so add the pronoun if it isn't clear who you mean. The *noi* form is the same as in the present tense. Verbs like *finire* keep their **-isc-**.",
+    "table": {
+     "head": [
+      "",
+      "parlare",
+      "prendere",
+      "dormire",
+      "finire"
+     ],
+     "rows": [
+      [
+       "che io",
+       "parli",
+       "prenda",
+       "dorma",
+       "finisca"
+      ],
+      [
+       "che tu",
+       "parli",
+       "prenda",
+       "dorma",
+       "finisca"
+      ],
+      [
+       "che lui / lei / Lei",
+       "parli",
+       "prenda",
+       "dorma",
+       "finisca"
+      ],
+      [
+       "che noi",
+       "parliamo",
+       "prendiamo",
+       "dormiamo",
+       "finiamo"
+      ],
+      [
+       "che voi",
+       "parliate",
+       "prendiate",
+       "dormiate",
+       "finiate"
+      ],
+      [
+       "che loro",
+       "parlino",
+       "prendano",
+       "dormano",
+       "finiscano"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Irregular forms",
+    "body": "Learn these by heart, because they come up all the time. Others follow the *io* form of the present: *vengo → venga*, *posso → possa*, *dico → dica*, *voglio → voglia*. Also note *sapere → sappia*, *stare → stia* and *dare → dia*.",
+    "table": {
+     "head": [
+      "",
+      "essere",
+      "avere",
+      "andare",
+      "fare"
+     ],
+     "rows": [
+      [
+       "che io",
+       "sia",
+       "abbia",
+       "vada",
+       "faccia"
+      ],
+      [
+       "che tu",
+       "sia",
+       "abbia",
+       "vada",
+       "faccia"
+      ],
+      [
+       "che lui / lei / Lei",
+       "sia",
+       "abbia",
+       "vada",
+       "faccia"
+      ],
+      [
+       "che noi",
+       "siamo",
+       "abbiamo",
+       "andiamo",
+       "facciamo"
+      ],
+      [
+       "che voi",
+       "siate",
+       "abbiate",
+       "andiate",
+       "facciate"
+      ],
+      [
+       "che loro",
+       "siano",
+       "abbiano",
+       "vadano",
+       "facciano"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "What triggers it",
+    "body": "It follows opinions and doubts (*penso che, credo che, dubito che*), wishes and feelings (*voglio che, spero che, sono contento che*), expressions like *è importante che*, and connectors like **benché / sebbene** (although), **affinché** (so that), **prima che** (before) and **a meno che non** (unless). If both verbs have the **same subject**, use *di* + infinitive, or just the infinitive after *voglio*: *Penso di partire* (I'm thinking of leaving)."
+   }
+  ],
+  "examples": [
+   {
+    "text": "Penso che sia una buona idea.",
+    "en": "I think it's a good idea."
+   },
+   {
+    "text": "Spero che tu stia bene.",
+    "en": "I hope you're well."
+   },
+   {
+    "text": "Voglio che tu venga con me.",
+    "en": "I want you to come with me."
+   },
+   {
+    "text": "È importante che tutti capiscano.",
+    "en": "It's important that everyone understands."
+   },
+   {
+    "text": "Benché sia tardi, non ho sonno.",
+    "en": "Although it's late, I'm not sleepy."
+   },
+   {
+    "text": "Andiamo via prima che cominci a piovere.",
+    "en": "Let's leave before it starts raining."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Voglio te venire con me.",
+    "right": "Voglio che tu venga con me.",
+    "why": "'I want you to...' can't be translated word for word. Use voglio che + subjunctive."
+   },
+   {
+    "wrong": "Penso che io ho ragione.",
+    "right": "Penso di avere ragione.",
+    "why": "When both verbs have the same subject, use di + infinitive."
+   },
+   {
+    "wrong": "So che lui sia a casa.",
+    "right": "So che lui è a casa.",
+    "why": "Sapere in a positive statement presents a fact, so use the normal present."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "Complete in careful, standard Italian: 'Credo che Marco ___ ragione.' (I think Marco is right.)",
+    "options": [
+     "ha",
+     "abbia",
+     "abbi",
+     "avere"
+    ],
+    "answer": "abbia",
+    "explain": "Credo che gives an opinion, so standard Italian uses the subjunctive abbia. You will hear ha in casual speech, but it isn't considered correct in careful Italian."
+   },
+   {
+    "type": "fill",
+    "prompt": "Spero che voi ___ di lavorare presto oggi.",
+    "en": "I hope you finish work early today. (to more than one person)",
+    "answers": [
+     "finiate"
+    ],
+    "hint": "finire, subjunctive",
+    "explain": "The voi ending is -iate, and finire has no -isc- with noi and voi."
+   },
+   {
+    "type": "translate_to",
+    "prompt": "I want you to come with me. (informal, to one person)",
+    "answers": [
+     "Voglio che tu venga con me",
+     "Voglio che venga con me",
+     "Io voglio che tu venga con me"
+    ],
+    "explain": "The two verbs have different subjects, so you need che + subjunctive. Adding tu makes it clear who you mean."
+   },
+   {
+    "type": "translate_from",
+    "prompt": "È possibile che arrivino in ritardo.",
+    "answers": [
+     "It's possible that they'll arrive late",
+     "It's possible they'll arrive late",
+     "They may arrive late",
+     "They might arrive late",
+     "It is possible that they will arrive late",
+     "It's possible they'll be late"
+    ],
+    "explain": "È possibile che takes the subjunctive. The present subjunctive also covers the future in Italian."
+   },
+   {
+    "type": "build",
+    "en": "I don't think it's a good idea.",
+    "answer": "Non penso che sia una buona idea",
+    "alts": [
+     "Penso che non sia una buona idea"
+    ],
+    "distractors": [
+     "è",
+     "essere"
+    ],
+    "explain": "Pensare che introduces an opinion, so essere becomes sia. Using è is common in casual speech but not standard."
+   },
+   {
+    "type": "choice",
+    "prompt": "Which sentence correctly says 'I hope to see you soon' (I hope, I see)?",
+    "options": [
+     "Spero che io ti veda presto",
+     "Spero che ti vedo presto",
+     "Spero di vederti presto"
+    ],
+    "answer": "Spero di vederti presto",
+    "explain": "The subject is the same for both verbs, so use di + infinitive. Che + subjunctive is for two different subjects."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "choice",
+    "prompt": "Which sentence is correct for 'I know that he's Italian'?",
+    "options": [
+     "So che è italiano",
+     "So che sia italiano",
+     "So che essere italiano"
+    ],
+    "answer": "So che è italiano",
+    "explain": "So che states a fact, so it takes the normal present. The subjunctive is for opinions, doubts and wishes."
+   },
+   {
+    "type": "fill",
+    "prompt": "Benché ___ freddo, Luca esce senza cappotto.",
+    "en": "Although it's cold, Luca goes out without a coat.",
+    "answers": [
+     "faccia"
+    ],
+    "hint": "fare, subjunctive",
+    "explain": "Benché always takes the subjunctive, so fa freddo becomes faccia freddo. Anche se would take the normal fa."
+   },
+   {
+    "type": "translate_to",
+    "prompt": "I hope you're well. (informal, to one person)",
+    "answers": [
+     "Spero che tu stia bene",
+     "Spero che stia bene",
+     "Spero tu stia bene"
+    ],
+    "explain": "Spero che takes the subjunctive, and 'to be well' uses stare: stia."
+   },
+   {
+    "type": "build",
+    "en": "It's better that they go home.",
+    "answer": "È meglio che loro vadano a casa",
+    "distractors": [
+     "vanno",
+     "andare"
+    ],
+    "explain": "È meglio che takes the subjunctive, so vanno becomes vadano."
+   },
+   {
+    "type": "choice",
+    "prompt": "Complete: 'Te lo spiego di nuovo ___ tu capisca.' (so that you understand)",
+    "options": [
+     "anche se",
+     "siccome",
+     "dopo che",
+     "affinché"
+    ],
+    "answer": "affinché",
+    "explain": "Affinché means 'so that' and needs the subjunctive, which matches capisca. In everyday speech perché + subjunctive does the same job."
+   }
+  ]
+ }
+]

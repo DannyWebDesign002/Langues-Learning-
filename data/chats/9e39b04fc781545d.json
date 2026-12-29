@@ -1,0 +1,33 @@
+{
+ "id": "9e39b04fc781545d",
+ "created": 1798516242855,
+ "updated": 1798516246333,
+ "messages": [
+  {
+   "role": "assistant",
+   "text": "¡Hola! Soy Inés, de Valencia. Hoy hablamos de viajes: ¡me encantan! ¿Qué lugar quieres visitar?",
+   "en": "Hi! I'm Inés, from Valencia. Today we're talking about travel: I love it! What place do you want to visit?",
+   "words": [
+    {
+     "text": "viajes",
+     "en": "trips, travel",
+     "say": "BYAH-hehs"
+    },
+    {
+     "text": "me encantan",
+     "en": "I love them",
+     "say": "meh en-KAHN-tahn"
+    },
+    {
+     "text": "quieres visitar",
+     "en": "you want to visit",
+     "say": "KYEH-rehs bee-see-TAHR"
+    }
+   ],
+   "at": 1798516246333
+  }
+ ],
+ "lang": "es",
+ "topic": "Travel",
+ "scenario": null
+}

@@ -1,0 +1,366 @@
+[
+ {
+  "id": "es-s-friend-01",
+  "level": "A1",
+  "topic": "friends",
+  "title": "Coffee this afternoon",
+  "setup": "Your friend Lucía sends you a message. You are free later today and you want to see her.",
+  "line": "¡Hola! ¿Tomamos un café esta tarde?",
+  "line_en": "Hi! Shall we have a coffee this afternoon?",
+  "goals": [
+   "Say yes",
+   "Suggest a time",
+   "Ask where"
+  ],
+  "model": "¡Hola, Lucía! Sí, ¡qué bien! ¿A las cinco? ¿Dónde quedamos?",
+  "model_en": "Hi, Lucía! Yes, great! At five? Where shall we meet?",
+  "useful": [
+   {
+    "text": "¿A las cinco?",
+    "en": "At five?"
+   },
+   {
+    "text": "¿Dónde quedamos?",
+    "en": "Where shall we meet? (Spain)"
+   },
+   {
+    "text": "esta tarde",
+    "en": "this afternoon"
+   }
+  ]
+ },
+ {
+  "id": "es-s-friend-02",
+  "level": "A1",
+  "topic": "friends",
+  "title": "What are you up to?",
+  "setup": "It is Sunday morning. Your friend Dani is bored and sends you a message.",
+  "line": "¡Buenas! ¿Qué haces? Yo estoy en casa, aburrido.",
+  "line_en": "Hey! What are you doing? I'm at home, bored.",
+  "goals": [
+   "Say where you are",
+   "Say what you are doing",
+   "Invite your friend to do something"
+  ],
+  "model": "¡Hola, Dani! Estoy en casa también. Escucho música y tomo un café. ¿Quieres ir al parque?",
+  "model_en": "Hi, Dani! I'm at home too. I'm listening to music and having a coffee. Do you want to go to the park?",
+  "useful": [
+   {
+    "text": "Estoy en casa.",
+    "en": "I'm at home."
+   },
+   {
+    "text": "¿Quieres ir a...?",
+    "en": "Do you want to go to...?"
+   },
+   {
+    "text": "también",
+    "en": "too, also"
+   }
+  ]
+ },
+ {
+  "id": "es-s-friend-03",
+  "level": "A1",
+  "topic": "friends",
+  "title": "Pizza or tapas?",
+  "setup": "You are meeting your friend Marta for dinner. She asks you to choose the food.",
+  "line": "¡Tengo mucha hambre! ¿Qué prefieres, pizza o tapas?",
+  "line_en": "I'm so hungry! What do you prefer, pizza or tapas?",
+  "goals": [
+   "Say you are hungry too",
+   "Choose the food",
+   "Say why"
+  ],
+  "model": "¡Yo también tengo hambre! Prefiero tapas, porque me gusta mucho la tortilla.",
+  "model_en": "I'm hungry too! I prefer tapas, because I really like Spanish omelette.",
+  "useful": [
+   {
+    "text": "Yo también.",
+    "en": "Me too."
+   },
+   {
+    "text": "Prefiero...",
+    "en": "I prefer..."
+   },
+   {
+    "text": "Me gusta mucho...",
+    "en": "I really like..."
+   }
+  ]
+ },
+ {
+  "id": "es-s-friend-04",
+  "level": "A2",
+  "topic": "friends",
+  "title": "How was your weekend?",
+  "setup": "It is Monday. You are having a drink with your friend Javi, who wants to hear about your weekend.",
+  "line": "Bueno, cuéntame, ¿qué tal el finde? ¿Hiciste algo?",
+  "line_en": "So, tell me, how was your weekend? Did you do anything?",
+  "goals": [
+   "Say two things you did",
+   "Say how it was",
+   "Ask about his weekend"
+  ],
+  "model": "¡Muy bien! El sábado fui a la playa con mi hermana y el domingo vi una serie en casa. Fue un finde muy tranquilo. ¿Y tú? ¿Saliste?",
+  "model_en": "Really good! On Saturday I went to the beach with my sister, and on Sunday I watched a series at home. It was a very quiet weekend. What about you? Did you go out?",
+  "useful": [
+   {
+    "text": "Fui a...",
+    "en": "I went to..."
+   },
+   {
+    "text": "Vi una serie.",
+    "en": "I watched a series."
+   },
+   {
+    "text": "Fue muy divertido.",
+    "en": "It was great fun."
+   }
+  ]
+ },
+ {
+  "id": "es-s-friend-05",
+  "level": "A2",
+  "topic": "friends",
+  "title": "Watch the match",
+  "setup": "There is a big football match tonight. Your friend Sergio sends you a message from the sofa.",
+  "line": "¡Hoy hay partido! ¿Lo vemos en mi casa o en el bar?",
+  "line_en": "There's a match today! Shall we watch it at mine or at the bar?",
+  "goals": [
+   "Choose a place and give a reason",
+   "Say what you are going to bring or buy",
+   "Say who you think is going to win"
+  ],
+  "model": "¡Mejor en tu casa! En el bar siempre hay mucha gente. Voy a llevar unas cervezas y patatas fritas. Creo que vamos a ganar dos a uno.",
+  "model_en": "Better at yours! There are always loads of people at the bar. I'm going to bring some beers and crisps. I think we're going to win two one.",
+  "useful": [
+   {
+    "text": "Voy a llevar...",
+    "en": "I'm going to bring..."
+   },
+   {
+    "text": "ganar / perder",
+    "en": "to win / to lose"
+   },
+   {
+    "text": "dos a uno",
+    "en": "two one (the score)"
+   }
+  ]
+ },
+ {
+  "id": "es-s-friend-06",
+  "level": "A2",
+  "topic": "friends",
+  "title": "You are late",
+  "setup": "You arranged to meet your friend Carmen at eight. It is ten past eight and you are still on the bus. She sends you a message.",
+  "line": "Oye, ¿dónde estás? Ya estoy en la puerta del cine.",
+  "line_en": "Hey, where are you? I'm already at the cinema entrance.",
+  "goals": [
+   "Say sorry",
+   "Explain why you are late",
+   "Say when you are going to arrive"
+  ],
+  "model": "¡Perdona, Carmen! Estoy en el autobús. He salido tarde del trabajo y hay mucho tráfico. Llego en diez minutos.",
+  "model_en": "Sorry, Carmen! I'm on the bus. I left work late and there's a lot of traffic. I'll be there in ten minutes.",
+  "useful": [
+   {
+    "text": "¡Perdona!",
+    "en": "Sorry!"
+   },
+   {
+    "text": "Hay mucho tráfico.",
+    "en": "There's a lot of traffic."
+   },
+   {
+    "text": "Llego en diez minutos.",
+    "en": "I'll be there in ten minutes."
+   }
+  ]
+ },
+ {
+  "id": "es-s-friend-07",
+  "level": "B1",
+  "topic": "friends",
+  "title": "Can you lend me fifty euros?",
+  "setup": "You are in a bar with your friend Raúl, who still owes you money from last month. Now he asks again.",
+  "line": "Tío, me da un poco de vergüenza, pero estoy sin blanca. ¿Me dejas cincuenta euros hasta el viernes?",
+  "line_en": "Mate, this is a bit embarrassing, but I'm skint. Can you lend me fifty euros until Friday?",
+  "goals": [
+   "Remind him about the money he owes you",
+   "Say what you can or cannot lend",
+   "Agree when he will pay you back"
+  ],
+  "model": "Hombre, es que todavía me debes treinta del mes pasado. Hoy te puedo dejar veinte, pero necesito que me lo devuelvas todo el viernes, porque tengo que pagar el alquiler. ¿Vale?",
+  "model_en": "Well, the thing is, you still owe me thirty from last month. I can lend you twenty today, but I need you to pay it all back on Friday, because I have to pay the rent. OK?",
+  "useful": [
+   {
+    "text": "deber dinero",
+    "en": "to owe money"
+   },
+   {
+    "text": "dejar / prestar",
+    "en": "to lend"
+   },
+   {
+    "text": "devolver",
+    "en": "to give back"
+   }
+  ]
+ },
+ {
+  "id": "es-s-friend-08",
+  "level": "B1",
+  "topic": "friends",
+  "title": "How did the date go?",
+  "setup": "Last night you went on a first date. Your friend Nuria calls you first thing in the morning.",
+  "line": "¡Cuéntamelo todo! ¿Qué tal la cita de anoche?",
+  "line_en": "Tell me everything! How was the date last night?",
+  "goals": [
+   "Say where you went and what you did",
+   "Describe the person",
+   "Say if you want to meet again"
+  ],
+  "model": "¡Pues muy bien! Fuimos a cenar a un sitio pequeño del centro y estuvimos hablando hasta la una. Es una persona muy maja y me reí un montón. Hemos quedado otra vez el jueves, así que ya te contaré.",
+  "model_en": "Really well! We went for dinner at a little place in the centre and we were talking until one. They're a really nice person and I laughed loads. We're meeting again on Thursday, so I'll keep you posted.",
+  "useful": [
+   {
+    "text": "una cita",
+    "en": "a date"
+   },
+   {
+    "text": "reírse un montón",
+    "en": "to laugh loads"
+   },
+   {
+    "text": "Ya te contaré.",
+    "en": "I'll keep you posted."
+   }
+  ]
+ },
+ {
+  "id": "es-s-friend-09",
+  "level": "B1",
+  "topic": "friends",
+  "title": "A terrible day",
+  "setup": "Your friend Álex sits down next to you in the bar with a long face.",
+  "line": "Vaya día... Mi jefa me ha echado la bronca delante de todos y encima he perdido las llaves.",
+  "line_en": "What a day... My boss told me off in front of everyone, and on top of that I've lost my keys.",
+  "goals": [
+   "Show sympathy",
+   "Ask what happened",
+   "Offer practical help"
+  ],
+  "model": "¡Uf, qué mal! Lo siento mucho. ¿Pero qué ha pasado con tu jefa? Mira, te invito a una caña y me lo cuentas. Y si no encuentras las llaves, puedes dormir en mi casa.",
+  "model_en": "Ugh, how awful! I'm really sorry. But what happened with your boss? Look, I'll buy you a beer and you can tell me about it. And if you don't find your keys, you can sleep at mine.",
+  "useful": [
+   {
+    "text": "echar la bronca a alguien",
+    "en": "to tell someone off (Spain)"
+   },
+   {
+    "text": "Te invito a...",
+    "en": "I'll buy you... / It's on me"
+   },
+   {
+    "text": "¡Qué mal!",
+    "en": "How awful!"
+   }
+  ]
+ },
+ {
+  "id": "es-s-friend-10",
+  "level": "B2",
+  "topic": "friends",
+  "title": "Do not text your ex",
+  "setup": "It is one in the morning. Your friend Irene, who broke up two months ago, sends you a message.",
+  "line": "Estoy pensando en escribirle a Marcos. Solo para ver cómo está. ¿Tú qué harías?",
+  "line_en": "I'm thinking of texting Marcos. Just to see how he is. What would you do?",
+  "goals": [
+   "Show you understand how she feels",
+   "Give your honest opinion with a reason",
+   "Suggest something else to do instead"
+  ],
+  "model": "Entiendo que lo eches de menos, de verdad, pero yo que tú no le escribiría, y menos a estas horas. La última vez estuviste una semana fatal. Si mañana todavía quieres hacerlo, lo hablamos con calma. Ahora apaga el móvil y duerme, y mañana te invito a desayunar, ¿vale?",
+  "model_en": "I understand that you miss him, I really do, but if I were you I wouldn't text him, especially not at this hour. Last time you felt awful for a week. If you still want to do it tomorrow, we'll talk it over calmly. Now turn off your phone and sleep, and tomorrow I'll buy you breakfast, OK?",
+  "useful": [
+   {
+    "text": "echar de menos a alguien",
+    "en": "to miss someone (Spain)"
+   },
+   {
+    "text": "yo que tú...",
+    "en": "if I were you..."
+   },
+   {
+    "text": "hablarlo con calma",
+    "en": "to talk it over calmly"
+   }
+  ]
+ },
+ {
+  "id": "es-s-friend-11",
+  "level": "B2",
+  "topic": "friends",
+  "title": "Somebody told my secret",
+  "setup": "Your friend Óscar told you in private that he is moving to another city. Now everybody knows, and he thinks it was you.",
+  "line": "Oye, ¿tú le has contado a alguien lo de mi mudanza? Porque ya lo sabe todo el mundo y solo te lo había dicho a ti.",
+  "line_en": "Hey, did you tell anyone about me moving? Because everyone knows now and you were the only one I'd told.",
+  "goals": [
+   "Admit it or deny it clearly",
+   "Explain what happened",
+   "Apologise or suggest how to fix it"
+  ],
+  "model": "Tienes razón, y lo siento muchísimo. Se me escapó el otro día hablando con Pilar; pensaba que ella ya lo sabía. No lo hice con mala intención, pero tendría que haberme callado. Si quieres, hablo con ella para que no se lo cuente a nadie más.",
+  "model_en": "You're right, and I'm so sorry. It slipped out the other day when I was talking to Pilar; I thought she already knew. I didn't mean any harm, but I should have kept quiet. If you like, I'll talk to her so that she doesn't tell anyone else.",
+  "useful": [
+   {
+    "text": "Se me escapó.",
+    "en": "It slipped out."
+   },
+   {
+    "text": "con mala intención",
+    "en": "with bad intentions, meaning harm"
+   },
+   {
+    "text": "Tendría que haberme callado.",
+    "en": "I should have kept quiet."
+   }
+  ]
+ },
+ {
+  "id": "es-s-friend-12",
+  "level": "C1",
+  "topic": "friends",
+  "title": "Quit the job, open a bar",
+  "setup": "After two glasses of wine, your friend Bea, who has a safe job and a mortgage, tells you her new plan. You love her, but you have doubts.",
+  "line": "Lo tengo decidido: dejo el trabajo y monto un bar en la playa. Y no me vengas con que es una locura.",
+  "line_en": "I've made up my mind: I'm quitting my job and opening a bar on the beach. And don't start telling me it's crazy.",
+  "goals": [
+   "React warmly without lying",
+   "Raise one or two serious doubts tactfully",
+   "Suggest a way to test the idea first"
+  ],
+  "model": "A ver, locura no es, y si alguien puede sacarlo adelante eres tú. Ahora bien, no te haría ningún favor si me callara: con la hipoteca de por medio, yo no me lanzaría sin tener al menos un año de gastos cubierto. ¿Y si pidieras una excedencia y trabajaras un verano en un chiringuito? Así verías si te gusta de verdad o si lo que necesitas son unas buenas vacaciones. Y si aun así sigues en tus trece, cuenta conmigo para la inauguración.",
+  "model_en": "Look, it's not crazy, and if anyone can make it work, it's you. That said, I wouldn't be doing you any favours if I kept quiet: with a mortgage involved, I wouldn't take the plunge without at least a year's expenses covered. What if you asked for unpaid leave and worked in a beach bar for a summer? That way you'd see whether you really like it or whether what you need is a good holiday. And if you still won't budge after that, count me in for the opening.",
+  "useful": [
+   {
+    "text": "sacar algo adelante",
+    "en": "to make something work, to pull it off"
+   },
+   {
+    "text": "una excedencia",
+    "en": "unpaid leave (Spain)"
+   },
+   {
+    "text": "un chiringuito",
+    "en": "a beach bar (Spain)"
+   },
+   {
+    "text": "seguir en sus trece",
+    "en": "to stick to your guns, not budge"
+   }
+  ]
+ }
+]
